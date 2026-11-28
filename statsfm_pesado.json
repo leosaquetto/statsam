@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-11-28T17:34:30.295853+00:00",
-  "lastUpdateBR": "2026-11-28T14:34:30.295859-03:00",
+  "lastUpdate": "2026-11-28T23:42:13.415231+00:00",
+  "lastUpdateBR": "2026-11-28T20:42:13.415237-03:00",
   "profiles": {
     "leo": {
       "displayName": "leo saquetto",
@@ -1660,13 +1660,13 @@
         "artists": [
           {
             "name": "Linkin Park",
-            "streams": 46,
+            "streams": 49,
             "id": 34844,
             "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
           {
             "name": "The Pretty Reckless",
-            "streams": 36,
+            "streams": 40,
             "id": 148665,
             "image": "https://i.scdn.co/image/ab67616100005174e47281f2be70ada41b934a71"
           },
@@ -1678,45 +1678,51 @@
           },
           {
             "name": "Evanescence",
-            "streams": 17,
+            "streams": 21,
             "id": 95877,
             "image": "https://i.scdn.co/image/ab67616100005174f42c2c9bead41b262780ea89"
           },
           {
             "name": "Paramore",
-            "streams": 15,
+            "streams": 19,
             "id": 3122,
             "image": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865"
           },
           {
             "name": "Avril Lavigne",
-            "streams": 14,
+            "streams": 16,
             "id": 2390,
             "image": "https://i.scdn.co/image/ab67616100005174cea575e8c9519d4367984256"
           },
           {
             "name": "Panic! At The Disco",
-            "streams": 10,
+            "streams": 11,
             "id": 6596,
             "image": "https://i.scdn.co/image/ab67616100005174b256ae9a4b82bfff97776ae2"
           },
           {
-            "name": "Green Day",
-            "streams": 7,
-            "id": 600,
-            "image": "https://i.scdn.co/image/ab676161000051746ff0cd5ef2ecf733804984bb"
-          },
-          {
             "name": "Nickelback",
-            "streams": 7,
+            "streams": 9,
             "id": 45228,
             "image": "https://i.scdn.co/image/ab676161000051742b4ea46f1ccb49ec25e74273"
+          },
+          {
+            "name": "Green Day",
+            "streams": 8,
+            "id": 600,
+            "image": "https://i.scdn.co/image/ab676161000051746ff0cd5ef2ecf733804984bb"
           },
           {
             "name": "Our Last Night",
             "streams": 7,
             "id": 54149,
             "image": "https://i.scdn.co/image/ab676161000051749d23c75528e428dd6e188666"
+          },
+          {
+            "name": "Tove Lo",
+            "streams": 6,
+            "id": 356,
+            "image": "https://i.scdn.co/image/ab67616100005174052316e437e3525c9f9b473b"
           },
           {
             "name": "Fall Out Boy",
@@ -1729,12 +1735,6 @@
             "streams": 5,
             "id": 86383,
             "image": "https://i.scdn.co/image/ab6761610000517438d8424c0aad47b9167e5556"
-          },
-          {
-            "name": "Tove Lo",
-            "streams": 4,
-            "id": 356,
-            "image": "https://i.scdn.co/image/ab67616100005174052316e437e3525c9f9b473b"
           },
           {
             "name": "t.A.T.u.",
@@ -1793,6 +1793,27 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b71e3c2b49368cb8008ecaa14c"
           },
           {
+            "id": 460714,
+            "name": "Faint",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 19898119,
+            "albumName": "Faint",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 6,
+            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc"
+          },
+          {
             "id": 252760,
             "name": "Wherever You Will Go",
             "artists": [
@@ -1814,27 +1835,6 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b78ea807b1e80ffc320412c317"
           },
           {
-            "id": 460714,
-            "name": "Faint",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 19898119,
-            "albumName": "Faint",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 5,
-            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc"
-          },
-          {
             "id": 853219,
             "name": "Breaking the Habit",
             "artists": [
@@ -1852,7 +1852,7 @@
             "albumImage": "https://i.scdn.co/image/ab6742d3000053b734bf796f1e059597fba362da",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 4,
+            "streams": 5,
             "image": "https://i.scdn.co/image/ab6742d3000053b734bf796f1e059597fba362da"
           },
           {
@@ -1873,8 +1873,50 @@
             "albumImage": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 4,
+            "streams": 5,
             "image": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e"
+          },
+          {
+            "id": 353118953,
+            "name": "Brick by Boring Brick",
+            "artists": [
+              {
+                "id": 3122,
+                "name": "Paramore"
+              }
+            ],
+            "artistIds": [
+              3122
+            ],
+            "albumId": 1853684,
+            "albumName": "Brand New Eyes",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 5,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 728477,
+            "name": "Misery Business",
+            "artists": [
+              {
+                "id": 3122,
+                "name": "Paramore"
+              }
+            ],
+            "artistIds": [
+              3122
+            ],
+            "albumId": 9104299,
+            "albumName": "Misery Business",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7929001451874cec533e30991",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 4,
+            "image": "https://i.scdn.co/image/ab6742d3000053b7929001451874cec533e30991"
           },
           {
             "id": 858054,
@@ -1919,6 +1961,27 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/88/44/b888443e-0bc9-5024-224c-793ad7fbe04f/mzi.cglpasri.jpg/768x768bb.jpg"
           },
           {
+            "id": 3243773,
+            "name": "That's What You Get",
+            "artists": [
+              {
+                "id": 3122,
+                "name": "Paramore"
+              }
+            ],
+            "artistIds": [
+              3122
+            ],
+            "albumId": 658291,
+            "albumName": "That's What You Get (International)",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273da1d0e17ce06d4205e08da38",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 4,
+            "image": "https://i.scdn.co/image/ab67616d0000b273da1d0e17ce06d4205e08da38"
+          },
+          {
             "id": 6308297,
             "name": "My Medicine - Single Version",
             "artists": [
@@ -1961,6 +2024,27 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b781b3f0758655a04057445263"
           },
           {
+            "id": 180562236,
+            "name": "How You Remind Me",
+            "artists": [
+              {
+                "id": 45228,
+                "name": "Nickelback"
+              }
+            ],
+            "artistIds": [
+              45228
+            ],
+            "albumId": 453607,
+            "albumName": "100 Greatest Guilty Pleasures: Cheesy Pop Hits",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7d/78/6f/7d786fd9-bff6-1fa7-c642-925945b71188/190295275310.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1497619294",
+            "streams": 4,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7d/78/6f/7d786fd9-bff6-1fa7-c642-925945b71188/190295275310.jpg/768x768bb.jpg"
+          },
+          {
             "id": 351243363,
             "name": "When I Wake Up",
             "artists": [
@@ -1980,90 +2064,6 @@
             "appleMusicId": null,
             "streams": 4,
             "image": "https://i.scdn.co/image/ab67616d0000b2735100f5726e17b4ad0189bf76"
-          },
-          {
-            "id": 353118953,
-            "name": "Brick by Boring Brick",
-            "artists": [
-              {
-                "id": 3122,
-                "name": "Paramore"
-              }
-            ],
-            "artistIds": [
-              3122
-            ],
-            "albumId": 1853684,
-            "albumName": "Brand New Eyes",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 4,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 133135,
-            "name": "Photograph",
-            "artists": [
-              {
-                "id": 45228,
-                "name": "Nickelback"
-              }
-            ],
-            "artistIds": [
-              45228
-            ],
-            "albumId": 1876806,
-            "albumName": "Photograph",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/35/e6/f1/mzi.uglbugad.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "282084062",
-            "streams": 3,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/35/e6/f1/mzi.uglbugad.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 155657,
-            "name": "All The Things She Said",
-            "artists": [
-              {
-                "id": 51833,
-                "name": "t.A.T.u."
-              }
-            ],
-            "artistIds": [
-              51833
-            ],
-            "albumId": 16487928,
-            "albumName": "All The Things She Said",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b78838d969ec7432d806a47899",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab6742d3000053b78838d969ec7432d806a47899"
-          },
-          {
-            "id": 243165,
-            "name": "Thnks fr th Mmrs",
-            "artists": [
-              {
-                "id": 22322,
-                "name": "Fall Out Boy"
-              }
-            ],
-            "artistIds": [
-              22322
-            ],
-            "albumId": 162604,
-            "albumName": "Infinity On High",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/de/c9/46dec97f-3420-529c-762c-f83b85f7fb63/07UMGIM15942.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "1445734023",
-            "streams": 3,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/de/c9/46dec97f-3420-529c-762c-f83b85f7fb63/07UMGIM15942.rgb.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -2080,7 +2080,7 @@
             "name": "Meteora",
             "artist": "Linkin Park",
             "artistId": 34844,
-            "streams": 18,
+            "streams": 21,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/768x768bb.jpg"
           },
           {
@@ -2096,8 +2096,16 @@
             "name": "Light Me Up",
             "artist": "The Pretty Reckless",
             "artistId": 148665,
-            "streams": 13,
+            "streams": 15,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/02/8a/cc028af2-2a71-ac1e-47a2-eaf43e6f2f22/00602527633664.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 43259,
+            "name": "Going To Hell",
+            "artist": "The Pretty Reckless",
+            "artistId": 148665,
+            "streams": 11,
+            "image": "https://i.scdn.co/image/ab67616d0000b2735b5fefdc77ebbb89c7ef342f"
           },
           {
             "id": 496442,
@@ -2106,14 +2114,6 @@
             "artistId": 34844,
             "streams": 10,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 43259,
-            "name": "Going To Hell",
-            "artist": "The Pretty Reckless",
-            "artistId": 148665,
-            "streams": 9,
-            "image": "https://i.scdn.co/image/ab67616d0000b2735b5fefdc77ebbb89c7ef342f"
           },
           {
             "id": 264850,
@@ -2128,8 +2128,32 @@
             "name": "Fallen",
             "artist": "Evanescence",
             "artistId": 95877,
-            "streams": 7,
+            "streams": 8,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 1853684,
+            "name": "Brand New Eyes",
+            "artist": "Paramore",
+            "artistId": 3122,
+            "streams": 8,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 122451,
+            "name": "The Open Door",
+            "artist": "Evanescence",
+            "artistId": 95877,
+            "streams": 7,
+            "image": "https://i.scdn.co/image/ab67616d0000b2737b8aabae10ab5bbe7c7f11c5"
+          },
+          {
+            "id": 683927,
+            "name": "American Idiot (Deluxe)",
+            "artist": "Green Day",
+            "artistId": 600,
+            "streams": 7,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/17/c2/mzi.ofggkufy.jpg/768x768bb.jpg"
           },
           {
             "id": 67404568,
@@ -2140,52 +2164,28 @@
             "image": "https://i.scdn.co/image/ab67616d0000b2731bb24f217de192d107fecf3a"
           },
           {
-            "id": 683927,
-            "name": "American Idiot (Deluxe)",
-            "artist": "Green Day",
-            "artistId": 600,
+            "id": 24679,
+            "name": "Let Go",
+            "artist": "Avril Lavigne",
+            "artistId": 2390,
             "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/17/c2/mzi.ofggkufy.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 1853684,
-            "name": "Brand New Eyes",
-            "artist": "Paramore",
-            "artistId": 3122,
-            "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/768x768bb.jpg"
           },
           {
             "id": 312474,
             "name": "All the Right Reasons",
             "artist": "Nickelback",
             "artistId": 45228,
-            "streams": 5,
+            "streams": 6,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f8/e0/db/f8e0db52-f6e5-5d85-6e0a-ae73e5caab11/mzi.qohxegpg.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 923431,
-            "name": "Camino Palmero",
-            "artist": "The Calling",
-            "artistId": 86383,
-            "streams": 5,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/b6/46/61/mzi.qbhlvhwc.jpg/768x768bb.jpg"
           },
           {
             "id": 9103975,
             "name": "Riot!",
             "artist": "Paramore",
             "artistId": 3122,
-            "streams": 5,
+            "streams": 6,
             "image": "https://i.scdn.co/image/ab67616d0000b27369966efa45b125ed6711b43c"
-          },
-          {
-            "id": 67082513,
-            "name": "Sanctuary",
-            "artist": "Evanescence",
-            "artistId": 95877,
-            "streams": 5,
-            "image": "https://i.scdn.co/image/ab67616d0000b27342806ddf31e791ffc86581eb"
           }
         ],
         "artistsIndex": {
@@ -2224,20 +2224,25 @@
             "name": "Panic! At The Disco",
             "image": "https://i.scdn.co/image/ab67616100005174b256ae9a4b82bfff97776ae2"
           },
-          "600": {
-            "id": 600,
-            "name": "Green Day",
-            "image": "https://i.scdn.co/image/ab676161000051746ff0cd5ef2ecf733804984bb"
-          },
           "45228": {
             "id": 45228,
             "name": "Nickelback",
             "image": "https://i.scdn.co/image/ab676161000051742b4ea46f1ccb49ec25e74273"
           },
+          "600": {
+            "id": 600,
+            "name": "Green Day",
+            "image": "https://i.scdn.co/image/ab676161000051746ff0cd5ef2ecf733804984bb"
+          },
           "54149": {
             "id": 54149,
             "name": "Our Last Night",
             "image": "https://i.scdn.co/image/ab676161000051749d23c75528e428dd6e188666"
+          },
+          "356": {
+            "id": 356,
+            "name": "Tove Lo",
+            "image": "https://i.scdn.co/image/ab67616100005174052316e437e3525c9f9b473b"
           },
           "22322": {
             "id": 22322,
@@ -2248,11 +2253,6 @@
             "id": 86383,
             "name": "The Calling",
             "image": "https://i.scdn.co/image/ab6761610000517438d8424c0aad47b9167e5556"
-          },
-          "356": {
-            "id": 356,
-            "name": "Tove Lo",
-            "image": "https://i.scdn.co/image/ab67616100005174052316e437e3525c9f9b473b"
           },
           "51833": {
             "id": 51833,
@@ -2294,19 +2294,19 @@
             "artistName": "The Pretty Reckless",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/02/8a/cc028af2-2a71-ac1e-47a2-eaf43e6f2f22/00602527633664.rgb.jpg/768x768bb.jpg"
           },
-          "496442": {
-            "id": 496442,
-            "name": "Hybrid Theory",
-            "artistId": 34844,
-            "artistName": "Linkin Park",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
-          },
           "43259": {
             "id": 43259,
             "name": "Going To Hell",
             "artistId": 148665,
             "artistName": "The Pretty Reckless",
             "image": "https://i.scdn.co/image/ab67616d0000b2735b5fefdc77ebbb89c7ef342f"
+          },
+          "496442": {
+            "id": 496442,
+            "name": "Hybrid Theory",
+            "artistId": 34844,
+            "artistName": "Linkin Park",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
           },
           "264850": {
             "id": 264850,
@@ -2322,12 +2322,19 @@
             "artistName": "Evanescence",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/768x768bb.jpg"
           },
-          "67404568": {
-            "id": 67404568,
-            "name": "Dear God",
-            "artistId": 148665,
-            "artistName": "The Pretty Reckless",
-            "image": "https://i.scdn.co/image/ab67616d0000b2731bb24f217de192d107fecf3a"
+          "1853684": {
+            "id": 1853684,
+            "name": "Brand New Eyes",
+            "artistId": 3122,
+            "artistName": "Paramore",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
+          },
+          "122451": {
+            "id": 122451,
+            "name": "The Open Door",
+            "artistId": 95877,
+            "artistName": "Evanescence",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737b8aabae10ab5bbe7c7f11c5"
           },
           "683927": {
             "id": 683927,
@@ -2336,12 +2343,19 @@
             "artistName": "Green Day",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/17/c2/mzi.ofggkufy.jpg/768x768bb.jpg"
           },
-          "1853684": {
-            "id": 1853684,
-            "name": "Brand New Eyes",
-            "artistId": 3122,
-            "artistName": "Paramore",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
+          "67404568": {
+            "id": 67404568,
+            "name": "Dear God",
+            "artistId": 148665,
+            "artistName": "The Pretty Reckless",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731bb24f217de192d107fecf3a"
+          },
+          "24679": {
+            "id": 24679,
+            "name": "Let Go",
+            "artistId": 2390,
+            "artistName": "Avril Lavigne",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/768x768bb.jpg"
           },
           "312474": {
             "id": 312474,
@@ -2350,26 +2364,12 @@
             "artistName": "Nickelback",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f8/e0/db/f8e0db52-f6e5-5d85-6e0a-ae73e5caab11/mzi.qohxegpg.jpg/768x768bb.jpg"
           },
-          "923431": {
-            "id": 923431,
-            "name": "Camino Palmero",
-            "artistId": 86383,
-            "artistName": "The Calling",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/b6/46/61/mzi.qbhlvhwc.jpg/768x768bb.jpg"
-          },
           "9103975": {
             "id": 9103975,
             "name": "Riot!",
             "artistId": 3122,
             "artistName": "Paramore",
             "image": "https://i.scdn.co/image/ab67616d0000b27369966efa45b125ed6711b43c"
-          },
-          "67082513": {
-            "id": 67082513,
-            "name": "Sanctuary",
-            "artistId": 95877,
-            "artistName": "Evanescence",
-            "image": "https://i.scdn.co/image/ab67616d0000b27342806ddf31e791ffc86581eb"
           },
           "9102603": {
             "id": 9102603,
@@ -2383,17 +2383,17 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b71e3c2b49368cb8008ecaa14c",
             "artistId": 46518
           },
-          "18139038": {
-            "id": 18139038,
-            "name": "Wherever You Will Go (First Video- in Tijuana)",
-            "image": "https://i.scdn.co/image/ab6742d3000053b78ea807b1e80ffc320412c317",
-            "artistId": 86383
-          },
           "19898119": {
             "id": 19898119,
             "name": "Faint",
             "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
             "artistId": 34844
+          },
+          "18139038": {
+            "id": 18139038,
+            "name": "Wherever You Will Go (First Video- in Tijuana)",
+            "image": "https://i.scdn.co/image/ab6742d3000053b78ea807b1e80ffc320412c317",
+            "artistId": 86383
           },
           "26780463": {
             "id": 26780463,
@@ -2407,11 +2407,23 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e",
             "artistId": 34844
           },
+          "9104299": {
+            "id": 9104299,
+            "name": "Misery Business",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7929001451874cec533e30991",
+            "artistId": 3122
+          },
           "1256548": {
             "id": 1256548,
             "name": "Simple Plan",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/88/44/b888443e-0bc9-5024-224c-793ad7fbe04f/mzi.cglpasri.jpg/768x768bb.jpg",
             "artistId": 46518
+          },
+          "658291": {
+            "id": 658291,
+            "name": "That's What You Get (International)",
+            "image": "https://i.scdn.co/image/ab67616d0000b273da1d0e17ce06d4205e08da38",
+            "artistId": 3122
           },
           "9121540": {
             "id": 9121540,
@@ -2425,29 +2437,17 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b781b3f0758655a04057445263",
             "artistId": 46518
           },
+          "453607": {
+            "id": 453607,
+            "name": "100 Greatest Guilty Pleasures: Cheesy Pop Hits",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7d/78/6f/7d786fd9-bff6-1fa7-c642-925945b71188/190295275310.jpg/768x768bb.jpg",
+            "artistId": 45228
+          },
           "65050884": {
             "id": 65050884,
             "name": "When I Wake Up",
             "image": "https://i.scdn.co/image/ab67616d0000b2735100f5726e17b4ad0189bf76",
             "artistId": 148665
-          },
-          "1876806": {
-            "id": 1876806,
-            "name": "Photograph",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/35/e6/f1/mzi.uglbugad.jpg/768x768bb.jpg",
-            "artistId": 45228
-          },
-          "16487928": {
-            "id": 16487928,
-            "name": "All The Things She Said",
-            "image": "https://i.scdn.co/image/ab6742d3000053b78838d969ec7432d806a47899",
-            "artistId": 51833
-          },
-          "162604": {
-            "id": 162604,
-            "name": "Infinity On High",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/de/c9/46dec97f-3420-529c-762c-f83b85f7fb63/07UMGIM15942.rgb.jpg/768x768bb.jpg",
-            "artistId": 22322
           }
         }
       },
@@ -2461,25 +2461,25 @@
           },
           {
             "name": "The Pretty Reckless",
-            "streams": 119,
+            "streams": 123,
             "id": 148665,
             "image": "https://i.scdn.co/image/ab67616100005174e47281f2be70ada41b934a71"
           },
           {
             "name": "Tove Lo",
-            "streams": 106,
+            "streams": 108,
             "id": 356,
             "image": "https://i.scdn.co/image/ab67616100005174052316e437e3525c9f9b473b"
           },
           {
             "name": "Paramore",
-            "streams": 97,
+            "streams": 101,
             "id": 3122,
             "image": "https://i.scdn.co/image/ab67616100005174b10c34546a4ca2d7faeb8865"
           },
           {
             "name": "Linkin Park",
-            "streams": 59,
+            "streams": 62,
             "id": 34844,
             "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
@@ -2509,7 +2509,7 @@
           },
           {
             "name": "Evanescence",
-            "streams": 24,
+            "streams": 28,
             "id": 95877,
             "image": "https://i.scdn.co/image/ab67616100005174f42c2c9bead41b262780ea89"
           },
@@ -2527,7 +2527,7 @@
           },
           {
             "name": "Avril Lavigne",
-            "streams": 17,
+            "streams": 19,
             "id": 2390,
             "image": "https://i.scdn.co/image/ab67616100005174cea575e8c9519d4367984256"
           },
@@ -2563,7 +2563,7 @@
             "albumImage": "https://i.scdn.co/image/ab67616d0000b273da1d0e17ce06d4205e08da38",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 16,
+            "streams": 17,
             "image": "https://i.scdn.co/image/ab67616d0000b273da1d0e17ce06d4205e08da38"
           },
           {
@@ -2584,7 +2584,7 @@
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 16,
+            "streams": 17,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
           },
           {
@@ -2689,7 +2689,7 @@
             "albumImage": "https://i.scdn.co/image/ab6742d3000053b7929001451874cec533e30991",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 9,
+            "streams": 10,
             "image": "https://i.scdn.co/image/ab6742d3000053b7929001451874cec533e30991"
           },
           {
@@ -2756,6 +2756,27 @@
             "image": "https://i.scdn.co/image/ab67616d0000b27339bb420b49e22664ab5ce425"
           },
           {
+            "id": 119314,
+            "name": "Ignorance",
+            "artists": [
+              {
+                "id": 3122,
+                "name": "Paramore"
+              }
+            ],
+            "artistIds": [
+              3122
+            ],
+            "albumId": 9103974,
+            "albumName": "Ignorance",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273792edff84880a1466aa8cee6",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 6,
+            "image": "https://i.scdn.co/image/ab67616d0000b273792edff84880a1466aa8cee6"
+          },
+          {
             "id": 139039,
             "name": "Welcome to My Life",
             "artists": [
@@ -2798,6 +2819,27 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/de/c9/46dec97f-3420-529c-762c-f83b85f7fb63/07UMGIM15942.rgb.jpg/768x768bb.jpg"
           },
           {
+            "id": 460714,
+            "name": "Faint",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 19898119,
+            "albumName": "Faint",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 6,
+            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc"
+          },
+          {
             "id": 858488,
             "name": "In the End",
             "artists": [
@@ -2817,48 +2859,6 @@
             "appleMusicId": null,
             "streams": 6,
             "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b"
-          },
-          {
-            "id": 1421367,
-            "name": "Decode",
-            "artists": [
-              {
-                "id": 3122,
-                "name": "Paramore"
-              }
-            ],
-            "artistIds": [
-              3122
-            ],
-            "albumId": 727493,
-            "albumName": "Twilight (Original Motion Picture Soundtrack)",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/43/ba/d8/mzi.aclozbpl.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "294342736",
-            "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/43/ba/d8/mzi.aclozbpl.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 5311697,
-            "name": "Meninos e Meninas",
-            "artists": [
-              {
-                "id": 176658,
-                "name": "Jão"
-              }
-            ],
-            "artistIds": [
-              176658
-            ],
-            "albumId": 713794,
-            "albumName": "PIRATA",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "1589526007",
-            "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -2895,20 +2895,20 @@
             "image": "https://i.scdn.co/image/ab67616d0000b27326110f06ccf587b0a465f873"
           },
           {
+            "id": 67119111,
+            "name": "ESTRUS",
+            "artist": "Tove Lo",
+            "artistId": 356,
+            "streams": 43,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ee/b1/e2eeb1c6-a96a-d768-643c-20e087bce6d8/00823375156413_Cover.jpg/768x768bb.jpg"
+          },
+          {
             "id": 713794,
             "name": "PIRATA",
             "artist": "Jão",
             "artistId": 176658,
             "streams": 42,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 67119111,
-            "name": "ESTRUS",
-            "artist": "Tove Lo",
-            "artistId": 356,
-            "streams": 41,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ee/b1/e2eeb1c6-a96a-d768-643c-20e087bce6d8/00823375156413_Cover.jpg/768x768bb.jpg"
           },
           {
             "id": 1870945,
@@ -2923,7 +2923,7 @@
             "name": "Brand New Eyes",
             "artist": "Paramore",
             "artistId": 3122,
-            "streams": 30,
+            "streams": 32,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/b3/d2/65/b3d265b4-0e8c-3d20-b5cb-b99d5927a378/dj.mgzcbtse.jpg/768x768bb.jpg"
           },
           {
@@ -2931,8 +2931,16 @@
             "name": "Riot!",
             "artist": "Paramore",
             "artistId": 3122,
-            "streams": 28,
+            "streams": 29,
             "image": "https://i.scdn.co/image/ab67616d0000b27369966efa45b125ed6711b43c"
+          },
+          {
+            "id": 43259,
+            "name": "Going To Hell",
+            "artist": "The Pretty Reckless",
+            "artistId": 148665,
+            "streams": 28,
+            "image": "https://i.scdn.co/image/ab67616d0000b2735b5fefdc77ebbb89c7ef342f"
           },
           {
             "id": 1976174,
@@ -2941,14 +2949,6 @@
             "artistId": 176658,
             "streams": 27,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/cb/06/62cb0610-5724-0c13-b32c-cd4512bbb534/18UMGIM48574.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 43259,
-            "name": "Going To Hell",
-            "artist": "The Pretty Reckless",
-            "artistId": 148665,
-            "streams": 26,
-            "image": "https://i.scdn.co/image/ab67616d0000b2735b5fefdc77ebbb89c7ef342f"
           },
           {
             "id": 1095773,
@@ -2963,8 +2963,16 @@
             "name": "Light Me Up",
             "artist": "The Pretty Reckless",
             "artistId": 148665,
-            "streams": 22,
+            "streams": 24,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/02/8a/cc028af2-2a71-ac1e-47a2-eaf43e6f2f22/00602527633664.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 85641,
+            "name": "Meteora",
+            "artist": "Linkin Park",
+            "artistId": 34844,
+            "streams": 21,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/768x768bb.jpg"
           },
           {
             "id": 496442,
@@ -2973,14 +2981,6 @@
             "artistId": 34844,
             "streams": 19,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 85641,
-            "name": "Meteora",
-            "artist": "Linkin Park",
-            "artistId": 34844,
-            "streams": 18,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/768x768bb.jpg"
           }
         ],
         "artistsIndex": {
@@ -3093,19 +3093,19 @@
             "artistName": "Jão",
             "image": "https://i.scdn.co/image/ab67616d0000b27326110f06ccf587b0a465f873"
           },
-          "713794": {
-            "id": 713794,
-            "name": "PIRATA",
-            "artistId": 176658,
-            "artistName": "Jão",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/768x768bb.jpg"
-          },
           "67119111": {
             "id": 67119111,
             "name": "ESTRUS",
             "artistId": 356,
             "artistName": "Tove Lo",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ee/b1/e2eeb1c6-a96a-d768-643c-20e087bce6d8/00823375156413_Cover.jpg/768x768bb.jpg"
+          },
+          "713794": {
+            "id": 713794,
+            "name": "PIRATA",
+            "artistId": 176658,
+            "artistName": "Jão",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/768x768bb.jpg"
           },
           "1870945": {
             "id": 1870945,
@@ -3128,19 +3128,19 @@
             "artistName": "Paramore",
             "image": "https://i.scdn.co/image/ab67616d0000b27369966efa45b125ed6711b43c"
           },
-          "1976174": {
-            "id": 1976174,
-            "name": "LOBOS",
-            "artistId": 176658,
-            "artistName": "Jão",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/cb/06/62cb0610-5724-0c13-b32c-cd4512bbb534/18UMGIM48574.rgb.jpg/768x768bb.jpg"
-          },
           "43259": {
             "id": 43259,
             "name": "Going To Hell",
             "artistId": 148665,
             "artistName": "The Pretty Reckless",
             "image": "https://i.scdn.co/image/ab67616d0000b2735b5fefdc77ebbb89c7ef342f"
+          },
+          "1976174": {
+            "id": 1976174,
+            "name": "LOBOS",
+            "artistId": 176658,
+            "artistName": "Jão",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/cb/06/62cb0610-5724-0c13-b32c-cd4512bbb534/18UMGIM48574.rgb.jpg/768x768bb.jpg"
           },
           "1095773": {
             "id": 1095773,
@@ -3156,19 +3156,19 @@
             "artistName": "The Pretty Reckless",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/02/8a/cc028af2-2a71-ac1e-47a2-eaf43e6f2f22/00602527633664.rgb.jpg/768x768bb.jpg"
           },
-          "496442": {
-            "id": 496442,
-            "name": "Hybrid Theory",
-            "artistId": 34844,
-            "artistName": "Linkin Park",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
-          },
           "85641": {
             "id": 85641,
             "name": "Meteora",
             "artistId": 34844,
             "artistName": "Linkin Park",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/768x768bb.jpg"
+          },
+          "496442": {
+            "id": 496442,
+            "name": "Hybrid Theory",
+            "artistId": 34844,
+            "artistName": "Linkin Park",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
           },
           "658291": {
             "id": 658291,
@@ -3212,6 +3212,12 @@
             "image": "https://i.scdn.co/image/ab67616d0000b27339bb420b49e22664ab5ce425",
             "artistId": 106927
           },
+          "9103974": {
+            "id": 9103974,
+            "name": "Ignorance",
+            "image": "https://i.scdn.co/image/ab67616d0000b273792edff84880a1466aa8cee6",
+            "artistId": 3122
+          },
           "223110": {
             "id": 223110,
             "name": "Addicted",
@@ -3224,17 +3230,17 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/de/c9/46dec97f-3420-529c-762c-f83b85f7fb63/07UMGIM15942.rgb.jpg/768x768bb.jpg",
             "artistId": 22322
           },
+          "19898119": {
+            "id": 19898119,
+            "name": "Faint",
+            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
+            "artistId": 34844
+          },
           "26868468": {
             "id": 26868468,
             "name": "In the End",
             "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b",
             "artistId": 34844
-          },
-          "727493": {
-            "id": 727493,
-            "name": "Twilight (Original Motion Picture Soundtrack)",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/43/ba/d8/mzi.aclozbpl.jpg/768x768bb.jpg",
-            "artistId": 3122
           }
         }
       }
@@ -3244,7 +3250,7 @@
         "artists": [
           {
             "name": "Gracie Abrams",
-            "streams": 6,
+            "streams": 7,
             "id": 4030,
             "image": "https://i.scdn.co/image/ab67616100005174e1800836d95b63c49e60ea3b"
           },
@@ -3335,6 +3341,27 @@
         ],
         "tracks": [
           {
+            "id": 121552,
+            "name": "Mess It Up",
+            "artists": [
+              {
+                "id": 4030,
+                "name": "Gracie Abrams"
+              }
+            ],
+            "artistIds": [
+              4030
+            ],
+            "albumId": 15486736,
+            "albumName": "Clean Girl",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/de/f5/55def527-36df-c2e0-1c35-a7609ad4dc62/23UMGIM86075.rgb.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1699114961",
+            "streams": 3,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/de/f5/55def527-36df-c2e0-1c35-a7609ad4dc62/23UMGIM86075.rgb.jpg/768x768bb.jpg"
+          },
+          {
             "id": 365724775,
             "name": "REDLIGHTS",
             "artists": [
@@ -3417,27 +3444,6 @@
             "appleMusicId": null,
             "streams": 2,
             "image": "https://i.scdn.co/image/ab67616d0000b27351a4a901f719f8293ab3e2ac"
-          },
-          {
-            "id": 121552,
-            "name": "Mess It Up",
-            "artists": [
-              {
-                "id": 4030,
-                "name": "Gracie Abrams"
-              }
-            ],
-            "artistIds": [
-              4030
-            ],
-            "albumId": 15486736,
-            "albumName": "Clean Girl",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/de/f5/55def527-36df-c2e0-1c35-a7609ad4dc62/23UMGIM86075.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "1699114961",
-            "streams": 2,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/de/f5/55def527-36df-c2e0-1c35-a7609ad4dc62/23UMGIM86075.rgb.jpg/768x768bb.jpg"
           },
           {
             "id": 368404749,
@@ -3592,6 +3598,27 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b71aff6ea6aa0cd8221268da76"
           },
           {
+            "id": 2221146,
+            "name": "Careless Whisper",
+            "artists": [
+              {
+                "id": 97371,
+                "name": "Grupo Extra"
+              }
+            ],
+            "artistIds": [
+              97371
+            ],
+            "albumId": 992882,
+            "albumName": "Simplemente Lo Mejor de la Bachata Urbana",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/cc/66/da/cc66da3b-f6a1-fcb9-a69e-8e33894d9e48/cover.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "871058734",
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/cc/66/da/cc66da3b-f6a1-fcb9-a69e-8e33894d9e48/cover.jpg/768x768bb.jpg"
+          },
+          {
             "id": 365879216,
             "name": "Ways to Hurt",
             "artists": [
@@ -3632,27 +3659,6 @@
             "appleMusicId": "6799852381",
             "streams": 1,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/66/00/e3660003-31b2-93e8-1f46-c28383d9e1a6/ticket.kyvrynkx.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 362310652,
-            "name": "Human Being",
-            "artists": [
-              {
-                "id": 171570,
-                "name": "Beautiful Chorus"
-              }
-            ],
-            "artistIds": [
-              171570
-            ],
-            "albumId": 68234521,
-            "albumName": "Human Being",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b27333de137842b633fad6a3f1a8",
-            "spotifyId": null,
-            "appleMusicId": "6775986689",
-            "streams": 1,
-            "image": "https://i.scdn.co/image/ab67616d0000b27333de137842b633fad6a3f1a8"
           }
         ],
         "albums": [
@@ -3864,6 +3870,10 @@
           "181179": {
             "id": 181179,
             "name": "Ashe"
+          },
+          "97371": {
+            "id": 97371,
+            "name": "Grupo Extra"
           }
         },
         "albumsIndex": {
@@ -3972,6 +3982,12 @@
             "artistName": "Najoua Belyzel",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/21/bf/48/21bf48f2-c6d6-a905-80e1-2bc8c3f5c192/cover.jpg/768x768bb.jpg"
           },
+          "15486736": {
+            "id": 15486736,
+            "name": "Clean Girl",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/de/f5/55def527-36df-c2e0-1c35-a7609ad4dc62/23UMGIM86075.rgb.jpg/768x768bb.jpg",
+            "artistId": 4030
+          },
           "70180548": {
             "id": 70180548,
             "name": "Housewife",
@@ -3989,12 +4005,6 @@
             "name": "Too Cute To Be Lonely",
             "image": "https://i.scdn.co/image/ab67616d0000b27351a4a901f719f8293ab3e2ac",
             "artistId": 503097
-          },
-          "15486736": {
-            "id": 15486736,
-            "name": "Clean Girl",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/de/f5/55def527-36df-c2e0-1c35-a7609ad4dc62/23UMGIM86075.rgb.jpg/768x768bb.jpg",
-            "artistId": 4030
           },
           "70428265": {
             "id": 70428265,
@@ -4031,6 +4041,12 @@
             "name": "Lasso The Moon",
             "image": "https://i.scdn.co/image/ab6742d3000053b71aff6ea6aa0cd8221268da76",
             "artistId": 181179
+          },
+          "992882": {
+            "id": 992882,
+            "name": "Simplemente Lo Mejor de la Bachata Urbana",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/cc/66/da/cc66da3b-f6a1-fcb9-a69e-8e33894d9e48/cover.jpg/768x768bb.jpg",
+            "artistId": 97371
           },
           "69130592": {
             "id": 69130592,
@@ -4878,11 +4894,11 @@
     "week": [
       {
         "name": "benny",
-        "streams": 210
+        "streams": 234
       },
       {
         "name": "peter",
-        "streams": 88
+        "streams": 90
       },
       {
         "name": "leo",
@@ -4900,11 +4916,11 @@
     "month": [
       {
         "name": "peter",
-        "streams": 1062
+        "streams": 1064
       },
       {
         "name": "benny",
-        "streams": 990
+        "streams": 1014
       },
       {
         "name": "gab",
@@ -4971,34 +4987,34 @@
     },
     "benny": {
       "week": {
-        "streams": 210,
-        "durationMs": 45624777,
-        "minutes": 760,
-        "hours": 12,
-        "avgPerDay": 30.0
+        "streams": 234,
+        "durationMs": 50844030,
+        "minutes": 847,
+        "hours": 14,
+        "avgPerDay": 33.4
       },
       "month": {
-        "streams": 990,
-        "durationMs": 205028108,
-        "minutes": 3417,
-        "hours": 56,
-        "avgPerDay": 35.4
+        "streams": 1014,
+        "durationMs": 210247361,
+        "minutes": 3504,
+        "hours": 58,
+        "avgPerDay": 36.2
       }
     },
     "peter": {
       "week": {
-        "streams": 88,
-        "durationMs": 17673233,
-        "minutes": 294,
-        "hours": 4,
-        "avgPerDay": 12.6
+        "streams": 90,
+        "durationMs": 18114571,
+        "minutes": 301,
+        "hours": 5,
+        "avgPerDay": 12.9
       },
       "month": {
-        "streams": 1062,
-        "durationMs": 184677690,
-        "minutes": 3077,
+        "streams": 1064,
+        "durationMs": 185119028,
+        "minutes": 3085,
         "hours": 51,
-        "avgPerDay": 37.9
+        "avgPerDay": 38.0
       }
     }
   },
@@ -5006,7 +5022,7 @@
     "leo": 0,
     "gab": 0,
     "savio": 0,
-    "benny": -12,
-    "peter": -74
+    "benny": 10,
+    "peter": -73
   }
 }
