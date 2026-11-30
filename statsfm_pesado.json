@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-11-29T17:53:46.124757+00:00",
-  "lastUpdateBR": "2026-11-29T14:53:46.124762-03:00",
+  "lastUpdate": "2026-11-30T00:20:17.076845+00:00",
+  "lastUpdateBR": "2026-11-29T21:20:17.076851-03:00",
   "profiles": {
     "leo": {
       "displayName": "leo saquetto",
@@ -1659,16 +1659,16 @@
       "week": {
         "artists": [
           {
-            "name": "Linkin Park",
-            "streams": 39,
-            "id": 34844,
-            "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
-          },
-          {
             "name": "The Pretty Reckless",
             "streams": 39,
             "id": 148665,
             "image": "https://i.scdn.co/image/ab67616100005174e47281f2be70ada41b934a71"
+          },
+          {
+            "name": "Linkin Park",
+            "streams": 38,
+            "id": 34844,
+            "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
           {
             "name": "Simple Plan",
@@ -2104,7 +2104,7 @@
             "name": "Hybrid Theory",
             "artist": "Linkin Park",
             "artistId": 34844,
-            "streams": 10,
+            "streams": 9,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/768x768bb.jpg"
           },
           {
@@ -2181,15 +2181,15 @@
           }
         ],
         "artistsIndex": {
-          "34844": {
-            "id": 34844,
-            "name": "Linkin Park",
-            "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
-          },
           "148665": {
             "id": 148665,
             "name": "The Pretty Reckless",
             "image": "https://i.scdn.co/image/ab67616100005174e47281f2be70ada41b934a71"
+          },
+          "34844": {
+            "id": 34844,
+            "name": "Linkin Park",
+            "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
           "46518": {
             "id": 46518,
@@ -3240,6 +3240,18 @@
       "week": {
         "artists": [
           {
+            "name": "Céline Dion",
+            "streams": 2,
+            "id": 18165,
+            "image": "https://i.scdn.co/image/ab67616100005174fe81f2540f9fa7564dd5e05c"
+          },
+          {
+            "name": "Miley Cyrus",
+            "streams": 3,
+            "id": 11,
+            "image": "https://i.scdn.co/image/ab67616100005174e6431a229c528350779bf77e"
+          },
+          {
             "name": "Olivia Rodrigo",
             "streams": 2,
             "id": 63543,
@@ -3268,12 +3280,6 @@
             "streams": 2,
             "id": 12094,
             "image": "https://i.scdn.co/image/ab67616100005174867f3b6ab5f4253a6e947490"
-          },
-          {
-            "name": "Miley Cyrus",
-            "streams": 2,
-            "id": 11,
-            "image": "https://i.scdn.co/image/ab67616100005174e6431a229c528350779bf77e"
           },
           {
             "name": "Tate McRae",
@@ -3322,12 +3328,6 @@
             "streams": 1,
             "id": 181179,
             "image": "https://i.scdn.co/image/ab676161000051741ecbc7955919e10c45604e85"
-          },
-          {
-            "name": "Grupo Extra",
-            "streams": 1,
-            "id": 97371,
-            "image": "https://i.scdn.co/image/ab67616100005174a4097cebb9cacddfe4d7bb56"
           }
         ],
         "tracks": [
@@ -3437,6 +3437,27 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/c0/20/d3c02098-76d0-e40f-0217-157620f9a6d8/23UM1IM32723.rgb.jpg/768x768bb.jpg"
           },
           {
+            "id": 2469428,
+            "name": "The Power of Love",
+            "artists": [
+              {
+                "id": 18165,
+                "name": "Céline Dion"
+              }
+            ],
+            "artistIds": [
+              18165
+            ],
+            "albumId": 57007986,
+            "albumName": "The Power of Love",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7ebf3cb30bac89518c92fec0d",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab6742d3000053b7ebf3cb30bac89518c92fec0d"
+          },
+          {
             "id": 368404749,
             "name": "Here You Come, There You Go",
             "artists": [
@@ -3456,6 +3477,27 @@
             "appleMusicId": null,
             "streams": 2,
             "image": "https://i.scdn.co/image/ab67616d0000b27334d956054901fb19f4376329"
+          },
+          {
+            "id": 1239851,
+            "name": "All By Myself",
+            "artists": [
+              {
+                "id": 18165,
+                "name": "Céline Dion"
+              }
+            ],
+            "artistIds": [
+              18165
+            ],
+            "albumId": 9108508,
+            "albumName": "All The Way...A Decade of Song",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b2733514f70c50b0ced14f670cb5",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab67616d0000b2733514f70c50b0ced14f670cb5"
           },
           {
             "id": 367734406,
@@ -3608,48 +3650,6 @@
             "appleMusicId": null,
             "streams": 1,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1f/25/c4/1f25c4bf-7f7a-ff26-8769-20ab6052dadf/09UMGIM40719.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 586688,
-            "name": "everything i wanted",
-            "artists": [
-              {
-                "id": 22320,
-                "name": "Billie Eilish"
-              }
-            ],
-            "artistIds": [
-              22320
-            ],
-            "albumId": 1874317,
-            "albumName": "Digster Pop Sommerhits",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/a8/37/bea83745-7b38-9084-7848-01b4f2e47ad1/20UMGIM51132.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/a8/37/bea83745-7b38-9084-7848-01b4f2e47ad1/20UMGIM51132.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 1297687,
-            "name": "Bloody Mary",
-            "artists": [
-              {
-                "id": 362,
-                "name": "Lady Gaga"
-              }
-            ],
-            "artistIds": [
-              362
-            ],
-            "albumId": 61804039,
-            "albumName": "Bloody Mary",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7645d100973673b394922b855",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 1,
-            "image": "https://i.scdn.co/image/ab6742d3000053b7645d100973673b394922b855"
           }
         ],
         "albums": [
@@ -3668,6 +3668,22 @@
             "artistId": 25059,
             "streams": 2,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 490017,
+            "name": "The Colour Of My Love",
+            "artist": "Céline Dion",
+            "artistId": 18165,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/46/90/d446905a-aac0-b7b2-ea83-fff76cedfdf2/884977419726.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 123603,
+            "name": "Falling Into You",
+            "artist": "Céline Dion",
+            "artistId": 18165,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/2c/fa/fd2cfa89-c6c4-e564-8e6e-7f03a5377744/886447854761.jpg/768x768bb.jpg"
           },
           {
             "id": 537766,
@@ -3694,6 +3710,14 @@
             "image": "https://i.scdn.co/image/ab67616d0000b2736d2bc35812c2d7f67d110e48"
           },
           {
+            "id": 24679,
+            "name": "Let Go",
+            "artist": "Avril Lavigne",
+            "artistId": 2390,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/768x768bb.jpg"
+          },
+          {
             "id": 68214526,
             "name": "Day and Night (Continued)",
             "artist": "Carly Rae Jepsen",
@@ -3708,6 +3732,22 @@
             "artistId": 238933,
             "streams": 1,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/78/c5/2c78c5d7-daba-d1c7-d982-099a480fb239/075679576170.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 15795964,
+            "name": "Come On Over (Diamond Edition / Super Deluxe)",
+            "artist": "Shania Twain",
+            "artistId": 17052,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/44/eb/d0/44ebd0ae-e7e9-0b0e-f253-dcf6dd4178c1/23UMGIM74312.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 113577,
+            "name": "The Singles (Expanded)",
+            "artist": "Phil Collins",
+            "artistId": 14221,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab67616d0000b2736731eabe4c268971eeed3c06"
           },
           {
             "id": 69130524,
@@ -3726,55 +3766,25 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/b9/74/bfb97427-13fb-b9e2-9d2a-2dff5dff926f/26UM1IM09221.rgb.jpg/768x768bb.jpg"
           },
           {
-            "id": 67651126,
-            "name": "Ritual",
-            "artist": "Icona Pop",
-            "artistId": 10737,
+            "id": 713819,
+            "name": "Plastic Hearts",
+            "artist": "Miley Cyrus",
+            "artistId": 11,
             "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/ce/d2/50ced266-3588-80a0-c055-d5c4c34c1bf5/196874669037.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 67152283,
-            "name": "Daughter from Hell (Deluxe)",
-            "artist": "Gracie Abrams",
-            "artistId": 4030,
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 67361532,
-            "name": "Dinner Party (+ Bonus Track)",
-            "artist": "Niall Horan",
-            "artistId": 2183,
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/27/2f/b6272f31-bf64-a2cc-e19f-0cb4e7c0623f/26UMGIM21495.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 68821674,
-            "name": "PRIMA",
-            "artist": "ADÉLA",
-            "artistId": 16610644,
-            "streams": 1,
-            "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c"
-          },
-          {
-            "id": 68703713,
-            "name": "Popstar (Bonus Edition)",
-            "artist": "Tinashe",
-            "artistId": 40581,
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/a9/3e/3ca93e2b-84c8-deb4-f246-8f300790f4a5/075679559692.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 1686954,
-            "name": "Interstellar: Original Motion Picture Soundtrack (Deluxe Digital Version)",
-            "artist": "Various Artists",
-            "artistId": 174,
-            "streams": 1,
-            "image": "https://i.scdn.co/image/ab67616d0000b27328433c81704157a07e2dcb28"
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/20/f5/ac20f597-4237-86e2-cd0a-4b4d4fe3b5b2/886448810216.jpg/768x768bb.jpg"
           }
         ],
         "artistsIndex": {
+          "18165": {
+            "id": 18165,
+            "name": "Céline Dion",
+            "image": "https://i.scdn.co/image/ab67616100005174fe81f2540f9fa7564dd5e05c"
+          },
+          "11": {
+            "id": 11,
+            "name": "Miley Cyrus",
+            "image": "https://i.scdn.co/image/ab67616100005174e6431a229c528350779bf77e"
+          },
           "63543": {
             "id": 63543,
             "name": "Olivia Rodrigo",
@@ -3799,11 +3809,6 @@
             "id": 12094,
             "name": "Troye Sivan",
             "image": "https://i.scdn.co/image/ab67616100005174867f3b6ab5f4253a6e947490"
-          },
-          "11": {
-            "id": 11,
-            "name": "Miley Cyrus",
-            "image": "https://i.scdn.co/image/ab67616100005174e6431a229c528350779bf77e"
           },
           "93777": {
             "id": 93777,
@@ -3847,12 +3852,7 @@
           },
           "97371": {
             "id": 97371,
-            "name": "Grupo Extra",
-            "image": "https://i.scdn.co/image/ab67616100005174a4097cebb9cacddfe4d7bb56"
-          },
-          "22320": {
-            "id": 22320,
-            "name": "Billie Eilish"
+            "name": "Grupo Extra"
           }
         },
         "albumsIndex": {
@@ -3869,6 +3869,20 @@
             "artistId": 25059,
             "artistName": "Ariana Grande",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/768x768bb.jpg"
+          },
+          "490017": {
+            "id": 490017,
+            "name": "The Colour Of My Love",
+            "artistId": 18165,
+            "artistName": "Céline Dion",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/46/90/d446905a-aac0-b7b2-ea83-fff76cedfdf2/884977419726.jpg/768x768bb.jpg"
+          },
+          "123603": {
+            "id": 123603,
+            "name": "Falling Into You",
+            "artistId": 18165,
+            "artistName": "Céline Dion",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/2c/fa/fd2cfa89-c6c4-e564-8e6e-7f03a5377744/886447854761.jpg/768x768bb.jpg"
           },
           "537766": {
             "id": 537766,
@@ -3891,6 +3905,13 @@
             "artistName": "Lady Gaga",
             "image": "https://i.scdn.co/image/ab67616d0000b2736d2bc35812c2d7f67d110e48"
           },
+          "24679": {
+            "id": 24679,
+            "name": "Let Go",
+            "artistId": 2390,
+            "artistName": "Avril Lavigne",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/768x768bb.jpg"
+          },
           "68214526": {
             "id": 68214526,
             "name": "Day and Night (Continued)",
@@ -3904,6 +3925,20 @@
             "artistId": 238933,
             "artistName": "Ravyn Lenae",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/78/c5/2c78c5d7-daba-d1c7-d982-099a480fb239/075679576170.jpg/768x768bb.jpg"
+          },
+          "15795964": {
+            "id": 15795964,
+            "name": "Come On Over (Diamond Edition / Super Deluxe)",
+            "artistId": 17052,
+            "artistName": "Shania Twain",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/44/eb/d0/44ebd0ae-e7e9-0b0e-f253-dcf6dd4178c1/23UMGIM74312.rgb.jpg/768x768bb.jpg"
+          },
+          "113577": {
+            "id": 113577,
+            "name": "The Singles (Expanded)",
+            "artistId": 14221,
+            "artistName": "Phil Collins",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736731eabe4c268971eeed3c06"
           },
           "69130524": {
             "id": 69130524,
@@ -3919,47 +3954,12 @@
             "artistName": "Holly Humberstone",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/b9/74/bfb97427-13fb-b9e2-9d2a-2dff5dff926f/26UM1IM09221.rgb.jpg/768x768bb.jpg"
           },
-          "67651126": {
-            "id": 67651126,
-            "name": "Ritual",
-            "artistId": 10737,
-            "artistName": "Icona Pop",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/ce/d2/50ced266-3588-80a0-c055-d5c4c34c1bf5/196874669037.jpg/768x768bb.jpg"
-          },
-          "67152283": {
-            "id": 67152283,
-            "name": "Daughter from Hell (Deluxe)",
-            "artistId": 4030,
-            "artistName": "Gracie Abrams",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/768x768bb.jpg"
-          },
-          "67361532": {
-            "id": 67361532,
-            "name": "Dinner Party (+ Bonus Track)",
-            "artistId": 2183,
-            "artistName": "Niall Horan",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/27/2f/b6272f31-bf64-a2cc-e19f-0cb4e7c0623f/26UMGIM21495.rgb.jpg/768x768bb.jpg"
-          },
-          "68821674": {
-            "id": 68821674,
-            "name": "PRIMA",
-            "artistId": 16610644,
-            "artistName": "ADÉLA",
-            "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c"
-          },
-          "68703713": {
-            "id": 68703713,
-            "name": "Popstar (Bonus Edition)",
-            "artistId": 40581,
-            "artistName": "Tinashe",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/a9/3e/3ca93e2b-84c8-deb4-f246-8f300790f4a5/075679559692.jpg/768x768bb.jpg"
-          },
-          "1686954": {
-            "id": 1686954,
-            "name": "Interstellar: Original Motion Picture Soundtrack (Deluxe Digital Version)",
-            "artistId": 174,
-            "artistName": "Various Artists",
-            "image": "https://i.scdn.co/image/ab67616d0000b27328433c81704157a07e2dcb28"
+          "713819": {
+            "id": 713819,
+            "name": "Plastic Hearts",
+            "artistId": 11,
+            "artistName": "Miley Cyrus",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/20/f5/ac20f597-4237-86e2-cd0a-4b4d4fe3b5b2/886448810216.jpg/768x768bb.jpg"
           },
           "70180548": {
             "id": 70180548,
@@ -3985,11 +3985,23 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/c0/20/d3c02098-76d0-e40f-0217-157620f9a6d8/23UM1IM32723.rgb.jpg/768x768bb.jpg",
             "artistId": 22369
           },
+          "57007986": {
+            "id": 57007986,
+            "name": "The Power of Love",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7ebf3cb30bac89518c92fec0d",
+            "artistId": 18165
+          },
           "70428265": {
             "id": 70428265,
             "name": "Here You Come, There You Go",
             "image": "https://i.scdn.co/image/ab67616d0000b27334d956054901fb19f4376329",
             "artistId": 4030
+          },
+          "9108508": {
+            "id": 9108508,
+            "name": "All The Way...A Decade of Song",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733514f70c50b0ced14f670cb5",
+            "artistId": 18165
           },
           "70180581": {
             "id": 70180581,
@@ -4025,18 +4037,6 @@
             "id": 25126967,
             "name": "The Fame Monster (UK Deluxe)",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1f/25/c4/1f25c4bf-7f7a-ff26-8769-20ab6052dadf/09UMGIM40719.rgb.jpg/768x768bb.jpg",
-            "artistId": 362
-          },
-          "1874317": {
-            "id": 1874317,
-            "name": "Digster Pop Sommerhits",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/a8/37/bea83745-7b38-9084-7848-01b4f2e47ad1/20UMGIM51132.rgb.jpg/768x768bb.jpg",
-            "artistId": 22320
-          },
-          "61804039": {
-            "id": 61804039,
-            "name": "Bloody Mary",
-            "image": "https://i.scdn.co/image/ab6742d3000053b7645d100973673b394922b855",
             "artistId": 362
           }
         }
@@ -4081,7 +4081,7 @@
           },
           {
             "name": "Miley Cyrus",
-            "streams": 30,
+            "streams": 31,
             "id": 11,
             "image": "https://i.scdn.co/image/ab67616100005174e6431a229c528350779bf77e"
           },
@@ -4875,11 +4875,11 @@
     "week": [
       {
         "name": "benny",
-        "streams": 208
+        "streams": 206
       },
       {
         "name": "peter",
-        "streams": 44
+        "streams": 50
       },
       {
         "name": "leo",
@@ -4897,7 +4897,7 @@
     "month": [
       {
         "name": "peter",
-        "streams": 1080
+        "streams": 1086
       },
       {
         "name": "benny",
@@ -4968,11 +4968,11 @@
     },
     "benny": {
       "week": {
-        "streams": 208,
-        "durationMs": 45867171,
-        "minutes": 764,
+        "streams": 206,
+        "durationMs": 45443221,
+        "minutes": 757,
         "hours": 12,
-        "avgPerDay": 29.7
+        "avgPerDay": 29.4
       },
       "month": {
         "streams": 1014,
@@ -4984,18 +4984,18 @@
     },
     "peter": {
       "week": {
-        "streams": 44,
-        "durationMs": 9102761,
-        "minutes": 151,
+        "streams": 50,
+        "durationMs": 10595504,
+        "minutes": 176,
         "hours": 2,
-        "avgPerDay": 6.3
+        "avgPerDay": 7.1
       },
       "month": {
-        "streams": 1080,
-        "durationMs": 188266815,
-        "minutes": 3137,
+        "streams": 1086,
+        "durationMs": 189759558,
+        "minutes": 3162,
         "hours": 52,
-        "avgPerDay": 37.2
+        "avgPerDay": 37.4
       }
     }
   },
@@ -5003,7 +5003,7 @@
     "leo": 0,
     "gab": 0,
     "savio": 0,
-    "benny": -11,
-    "peter": -89
+    "benny": -6,
+    "peter": -87
   }
 }
