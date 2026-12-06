@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-06T00:07:47.598368+00:00",
-  "lastUpdateBR": "2026-12-05T21:07:47.598373-03:00",
+  "lastUpdate": "2026-12-06T07:38:16.073072+00:00",
+  "lastUpdateBR": "2026-12-06T04:38:16.073078-03:00",
   "profiles": {
     "leo": {
       "displayName": "leo saquetto",
@@ -98,6 +98,12 @@
             "image": "https://i.scdn.co/image/ab67616100005174a5fe44561b6ce2a566c1f272"
           },
           {
+            "name": "Camila Cabello",
+            "streams": 5,
+            "id": 2084,
+            "image": "https://i.scdn.co/image/ab6761610000517476470faf6330235edbcb90a9"
+          },
+          {
             "name": "Specialist Moss",
             "streams": 6,
             "id": 59595,
@@ -126,12 +132,6 @@
             "streams": 3,
             "id": 16,
             "image": "https://i.scdn.co/image/ab67616100005174af20f7db5288bce9beede034"
-          },
-          {
-            "name": "Marco Antonio Solís",
-            "streams": 3,
-            "id": 24483,
-            "image": "https://i.scdn.co/image/ab676161000051749779920ba21b4d8ffd67e21e"
           }
         ],
         "tracks": [
@@ -644,6 +644,11 @@
             "name": "Anyma",
             "image": "https://i.scdn.co/image/ab67616100005174a5fe44561b6ce2a566c1f272"
           },
+          "2084": {
+            "id": 2084,
+            "name": "Camila Cabello",
+            "image": "https://i.scdn.co/image/ab6761610000517476470faf6330235edbcb90a9"
+          },
           "59595": {
             "id": 59595,
             "name": "Specialist Moss",
@@ -668,11 +673,6 @@
             "id": 16,
             "name": "Justin Bieber",
             "image": "https://i.scdn.co/image/ab67616100005174af20f7db5288bce9beede034"
-          },
-          "24483": {
-            "id": 24483,
-            "name": "Marco Antonio Solís",
-            "image": "https://i.scdn.co/image/ab676161000051749779920ba21b4d8ffd67e21e"
           },
           "16037186": {
             "id": 16037186,
@@ -930,6 +930,12 @@
             "image": "https://i.scdn.co/image/ab67616100005174a5fe44561b6ce2a566c1f272"
           },
           {
+            "name": "Camila Cabello",
+            "streams": 5,
+            "id": 2084,
+            "image": "https://i.scdn.co/image/ab6761610000517476470faf6330235edbcb90a9"
+          },
+          {
             "name": "Padre Marcelo Rossi",
             "streams": 4,
             "id": 31465,
@@ -964,12 +970,6 @@
             "streams": 3,
             "id": 16,
             "image": "https://i.scdn.co/image/ab67616100005174af20f7db5288bce9beede034"
-          },
-          {
-            "name": "Marco Antonio Solís",
-            "streams": 3,
-            "id": 24483,
-            "image": "https://i.scdn.co/image/ab676161000051749779920ba21b4d8ffd67e21e"
           }
         ],
         "tracks": [
@@ -1477,6 +1477,11 @@
             "name": "Anyma",
             "image": "https://i.scdn.co/image/ab67616100005174a5fe44561b6ce2a566c1f272"
           },
+          "2084": {
+            "id": 2084,
+            "name": "Camila Cabello",
+            "image": "https://i.scdn.co/image/ab6761610000517476470faf6330235edbcb90a9"
+          },
           "31465": {
             "id": 31465,
             "name": "Padre Marcelo Rossi",
@@ -1506,11 +1511,6 @@
             "id": 16,
             "name": "Justin Bieber",
             "image": "https://i.scdn.co/image/ab67616100005174af20f7db5288bce9beede034"
-          },
-          "24483": {
-            "id": 24483,
-            "name": "Marco Antonio Solís",
-            "image": "https://i.scdn.co/image/ab676161000051749779920ba21b4d8ffd67e21e"
           },
           "16037186": {
             "id": 16037186,
@@ -1739,7 +1739,7 @@
         "artists": [
           {
             "name": "Linkin Park",
-            "streams": 148,
+            "streams": 163,
             "id": 34844,
             "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
@@ -1830,6 +1830,27 @@
         ],
         "tracks": [
           {
+            "id": 287848118,
+            "name": "The Emptiness Machine",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 28645185,
+            "albumName": "The Emptiness Machine",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 14,
+            "image": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822"
+          },
+          {
             "id": 368883718,
             "name": "Boom Boom Pow - Live at Rock in Rio 2026",
             "artists": [
@@ -1851,27 +1872,6 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b726efdad7d9316f3cda321487"
           },
           {
-            "id": 287848118,
-            "name": "The Emptiness Machine",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 28645185,
-            "albumName": "The Emptiness Machine",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 12,
-            "image": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822"
-          },
-          {
             "id": 287849052,
             "name": "Heavy Is the Crown",
             "artists": [
@@ -1889,8 +1889,71 @@
             "albumImage": "https://i.scdn.co/image/ab67616d0000b273b25f445c40bb5cd1e22ec272",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 8,
+            "streams": 9,
             "image": "https://i.scdn.co/image/ab67616d0000b273b25f445c40bb5cd1e22ec272"
+          },
+          {
+            "id": 287849051,
+            "name": "Over Each Other",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 29740552,
+            "albumName": "Over Each Other",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 7,
+            "image": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7"
+          },
+          {
+            "id": 287849053,
+            "name": "Overflow",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 28645361,
+            "albumName": "From Zero",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1766137060",
+            "streams": 7,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 315849360,
+            "name": "Up From the Bottom",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 55793102,
+            "albumName": "From Zero (Deluxe Edition)",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 7,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
             "id": 858488,
@@ -1914,29 +1977,8 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b"
           },
           {
-            "id": 287849051,
-            "name": "Over Each Other",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 29740552,
-            "albumName": "Over Each Other",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 6,
-            "image": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7"
-          },
-          {
-            "id": 287849053,
-            "name": "Overflow",
+            "id": 287849056,
+            "name": "IGYEIH",
             "artists": [
               {
                 "id": 34844,
@@ -1951,30 +1993,9 @@
             "albumArtist": null,
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1766137060",
+            "appleMusicId": "1766137065",
             "streams": 6,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 315849360,
-            "name": "Up From the Bottom",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 55793102,
-            "albumName": "From Zero (Deluxe Edition)",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
             "id": 287849050,
@@ -1996,6 +2017,48 @@
             "appleMusicId": "1766137059",
             "streams": 5,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 287849057,
+            "name": "Good Things Go",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 28645361,
+            "albumName": "From Zero",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1766137066",
+            "streams": 5,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 315849362,
+            "name": "Let You Fade",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 55793102,
+            "albumName": "From Zero (Deluxe Edition)",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 5,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
             "id": 139039,
@@ -2040,8 +2103,8 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7ad7adc473100e436b50167e0"
           },
           {
-            "id": 287849056,
-            "name": "IGYEIH",
+            "id": 287849049,
+            "name": "Cut the Bridge",
             "artists": [
               {
                 "id": 34844,
@@ -2056,13 +2119,13 @@
             "albumArtist": null,
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1766137065",
+            "appleMusicId": "1766137052",
             "streams": 4,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
           },
           {
-            "id": 287849057,
-            "name": "Good Things Go",
+            "id": 287849055,
+            "name": "Stained",
             "artists": [
               {
                 "id": 34844,
@@ -2077,72 +2140,9 @@
             "albumArtist": null,
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1766137066",
+            "appleMusicId": "1766137064",
             "streams": 4,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 460714,
-            "name": "Faint",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 19898119,
-            "albumName": "Faint",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc"
-          },
-          {
-            "id": 853240,
-            "name": "Numb",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 26769082,
-            "albumName": "Numb",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e"
-          },
-          {
-            "id": 3879175,
-            "name": "A Place for My Head",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 526453,
-            "albumName": "Hybrid Theory (Bonus Edition)",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a"
           }
         ],
         "albums": [
@@ -2151,7 +2151,7 @@
             "name": "From Zero (Deluxe Edition)",
             "artist": "Linkin Park",
             "artistId": 34844,
-            "streams": 60,
+            "streams": 75,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
@@ -2450,17 +2450,17 @@
             "artistName": "Panic! At The Disco",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d13/h21/mzi.jktkppen.jpg/768x768bb.jpg"
           },
-          "70604528": {
-            "id": 70604528,
-            "name": "Boom Boom Pow (Live at Rock in Rio 2026)",
-            "image": "https://i.scdn.co/image/ab6742d3000053b726efdad7d9316f3cda321487",
-            "artistId": 402
-          },
           "28645185": {
             "id": 28645185,
             "name": "The Emptiness Machine",
             "image": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822",
             "artistId": 34844
+          },
+          "70604528": {
+            "id": 70604528,
+            "name": "Boom Boom Pow (Live at Rock in Rio 2026)",
+            "image": "https://i.scdn.co/image/ab6742d3000053b726efdad7d9316f3cda321487",
+            "artistId": 402
           },
           "29109736": {
             "id": 29109736,
@@ -2468,16 +2468,16 @@
             "image": "https://i.scdn.co/image/ab67616d0000b273b25f445c40bb5cd1e22ec272",
             "artistId": 34844
           },
-          "26868468": {
-            "id": 26868468,
-            "name": "In the End",
-            "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b",
-            "artistId": 34844
-          },
           "29740552": {
             "id": 29740552,
             "name": "Over Each Other",
             "image": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7",
+            "artistId": 34844
+          },
+          "26868468": {
+            "id": 26868468,
+            "name": "In the End",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b",
             "artistId": 34844
           },
           "223110": {
@@ -2491,24 +2491,6 @@
             "name": "Leave Out All The Rest",
             "image": "https://i.scdn.co/image/ab6742d3000053b7ad7adc473100e436b50167e0",
             "artistId": 34844
-          },
-          "19898119": {
-            "id": 19898119,
-            "name": "Faint",
-            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
-            "artistId": 34844
-          },
-          "26769082": {
-            "id": 26769082,
-            "name": "Numb",
-            "image": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e",
-            "artistId": 34844
-          },
-          "526453": {
-            "id": 526453,
-            "name": "Hybrid Theory (Bonus Edition)",
-            "image": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
-            "artistId": 34844
           }
         }
       },
@@ -2516,7 +2498,7 @@
         "artists": [
           {
             "name": "Linkin Park",
-            "streams": 148,
+            "streams": 163,
             "id": 34844,
             "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
@@ -2607,6 +2589,27 @@
         ],
         "tracks": [
           {
+            "id": 287848118,
+            "name": "The Emptiness Machine",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 28645185,
+            "albumName": "The Emptiness Machine",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 14,
+            "image": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822"
+          },
+          {
             "id": 368883718,
             "name": "Boom Boom Pow - Live at Rock in Rio 2026",
             "artists": [
@@ -2628,27 +2631,6 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b726efdad7d9316f3cda321487"
           },
           {
-            "id": 287848118,
-            "name": "The Emptiness Machine",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 28645185,
-            "albumName": "The Emptiness Machine",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 12,
-            "image": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822"
-          },
-          {
             "id": 287849052,
             "name": "Heavy Is the Crown",
             "artists": [
@@ -2666,8 +2648,71 @@
             "albumImage": "https://i.scdn.co/image/ab67616d0000b273b25f445c40bb5cd1e22ec272",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 8,
+            "streams": 9,
             "image": "https://i.scdn.co/image/ab67616d0000b273b25f445c40bb5cd1e22ec272"
+          },
+          {
+            "id": 287849051,
+            "name": "Over Each Other",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 29740552,
+            "albumName": "Over Each Other",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 7,
+            "image": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7"
+          },
+          {
+            "id": 287849053,
+            "name": "Overflow",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 28645361,
+            "albumName": "From Zero",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1766137060",
+            "streams": 7,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 315849360,
+            "name": "Up From the Bottom",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 55793102,
+            "albumName": "From Zero (Deluxe Edition)",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 7,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
             "id": 858488,
@@ -2691,29 +2736,8 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b"
           },
           {
-            "id": 287849051,
-            "name": "Over Each Other",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 29740552,
-            "albumName": "Over Each Other",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 6,
-            "image": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7"
-          },
-          {
-            "id": 287849053,
-            "name": "Overflow",
+            "id": 287849056,
+            "name": "IGYEIH",
             "artists": [
               {
                 "id": 34844,
@@ -2728,30 +2752,9 @@
             "albumArtist": null,
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1766137060",
+            "appleMusicId": "1766137065",
             "streams": 6,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 315849360,
-            "name": "Up From the Bottom",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 55793102,
-            "albumName": "From Zero (Deluxe Edition)",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
             "id": 287849050,
@@ -2773,6 +2776,48 @@
             "appleMusicId": "1766137059",
             "streams": 5,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 287849057,
+            "name": "Good Things Go",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 28645361,
+            "albumName": "From Zero",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1766137066",
+            "streams": 5,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 315849362,
+            "name": "Let You Fade",
+            "artists": [
+              {
+                "id": 34844,
+                "name": "Linkin Park"
+              }
+            ],
+            "artistIds": [
+              34844
+            ],
+            "albumId": 55793102,
+            "albumName": "From Zero (Deluxe Edition)",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 5,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
             "id": 139039,
@@ -2817,8 +2862,8 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7ad7adc473100e436b50167e0"
           },
           {
-            "id": 287849056,
-            "name": "IGYEIH",
+            "id": 287849049,
+            "name": "Cut the Bridge",
             "artists": [
               {
                 "id": 34844,
@@ -2833,13 +2878,13 @@
             "albumArtist": null,
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1766137065",
+            "appleMusicId": "1766137052",
             "streams": 4,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
           },
           {
-            "id": 287849057,
-            "name": "Good Things Go",
+            "id": 287849055,
+            "name": "Stained",
             "artists": [
               {
                 "id": 34844,
@@ -2854,72 +2899,9 @@
             "albumArtist": null,
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1766137066",
+            "appleMusicId": "1766137064",
             "streams": 4,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 460714,
-            "name": "Faint",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 19898119,
-            "albumName": "Faint",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc"
-          },
-          {
-            "id": 853240,
-            "name": "Numb",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 26769082,
-            "albumName": "Numb",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e"
-          },
-          {
-            "id": 3879175,
-            "name": "A Place for My Head",
-            "artists": [
-              {
-                "id": 34844,
-                "name": "Linkin Park"
-              }
-            ],
-            "artistIds": [
-              34844
-            ],
-            "albumId": 526453,
-            "albumName": "Hybrid Theory (Bonus Edition)",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 3,
-            "image": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a"
           }
         ],
         "albums": [
@@ -2928,7 +2910,7 @@
             "name": "From Zero (Deluxe Edition)",
             "artist": "Linkin Park",
             "artistId": 34844,
-            "streams": 60,
+            "streams": 75,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg"
           },
           {
@@ -3227,17 +3209,17 @@
             "artistName": "Linkin Park",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/a0/99/96a09900-97a6-5c31-cdf5-2b08d2baecac/093624948933.jpg/768x768bb.jpg"
           },
-          "70604528": {
-            "id": 70604528,
-            "name": "Boom Boom Pow (Live at Rock in Rio 2026)",
-            "image": "https://i.scdn.co/image/ab6742d3000053b726efdad7d9316f3cda321487",
-            "artistId": 402
-          },
           "28645185": {
             "id": 28645185,
             "name": "The Emptiness Machine",
             "image": "https://i.scdn.co/image/ab67616d0000b273263d80522efd7277ab2bb822",
             "artistId": 34844
+          },
+          "70604528": {
+            "id": 70604528,
+            "name": "Boom Boom Pow (Live at Rock in Rio 2026)",
+            "image": "https://i.scdn.co/image/ab6742d3000053b726efdad7d9316f3cda321487",
+            "artistId": 402
           },
           "29109736": {
             "id": 29109736,
@@ -3245,16 +3227,16 @@
             "image": "https://i.scdn.co/image/ab67616d0000b273b25f445c40bb5cd1e22ec272",
             "artistId": 34844
           },
-          "26868468": {
-            "id": 26868468,
-            "name": "In the End",
-            "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b",
-            "artistId": 34844
-          },
           "29740552": {
             "id": 29740552,
             "name": "Over Each Other",
             "image": "https://i.scdn.co/image/ab67616d0000b2737d2d3ce41a56f1a1962663e7",
+            "artistId": 34844
+          },
+          "26868468": {
+            "id": 26868468,
+            "name": "In the End",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7f42d4b204931b90719107e0b",
             "artistId": 34844
           },
           "223110": {
@@ -3267,24 +3249,6 @@
             "id": 9102603,
             "name": "Leave Out All The Rest",
             "image": "https://i.scdn.co/image/ab6742d3000053b7ad7adc473100e436b50167e0",
-            "artistId": 34844
-          },
-          "19898119": {
-            "id": 19898119,
-            "name": "Faint",
-            "image": "https://i.scdn.co/image/ab6742d3000053b70172366a61e571caded117fc",
-            "artistId": 34844
-          },
-          "26769082": {
-            "id": 26769082,
-            "name": "Numb",
-            "image": "https://i.scdn.co/image/ab6742d3000053b7024ce7bb5c0defdf6509fe8e",
-            "artistId": 34844
-          },
-          "526453": {
-            "id": 526453,
-            "name": "Hybrid Theory (Bonus Edition)",
-            "image": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
             "artistId": 34844
           }
         }
@@ -3575,27 +3539,6 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/2b/ce/d92bce95-afef-c9f5-fcba-5b646994756b/00602547946232.rgb.jpg/768x768bb.jpg"
           },
           {
-            "id": 718113,
-            "name": "Ride on Time",
-            "artists": [
-              {
-                "id": 17877,
-                "name": "Black Box"
-              }
-            ],
-            "artistIds": [
-              17877
-            ],
-            "albumId": 537766,
-            "albumName": "Dreamland",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/ad/3c/21ad3c4d-901a-734e-9177-62fa561bbfc8/887158543180_Cover.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 2,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/ad/3c/21ad3c4d-901a-734e-9177-62fa561bbfc8/887158543180_Cover.jpg/768x768bb.jpg"
-          },
-          {
             "id": 366192915,
             "name": "les bobos",
             "artists": [
@@ -3699,6 +3642,27 @@
             "appleMusicId": null,
             "streams": 3,
             "image": "https://i.scdn.co/image/ab67616d0000b273f8606f85b00cf8df90cb2d95"
+          },
+          {
+            "id": 17067,
+            "name": "Viva La Vida",
+            "artists": [
+              {
+                "id": 779,
+                "name": "Coldplay"
+              }
+            ],
+            "artistIds": [
+              779
+            ],
+            "albumId": 2073012,
+            "albumName": "Viva La Vida",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/78/48/0578486c-296b-3855-69a2-2925db01196c/190295978600.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1774282354",
+            "streams": 2,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/78/48/0578486c-296b-3855-69a2-2925db01196c/190295978600.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -3915,9 +3879,9 @@
             "id": 2203,
             "name": "Glass Animals"
           },
-          "17877": {
-            "id": 17877,
-            "name": "Black Box"
+          "779": {
+            "id": 779,
+            "name": "Coldplay"
           }
         },
         "albumsIndex": {
@@ -4050,12 +4014,6 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/2b/ce/d92bce95-afef-c9f5-fcba-5b646994756b/00602547946232.rgb.jpg/768x768bb.jpg",
             "artistId": 2203
           },
-          "537766": {
-            "id": 537766,
-            "name": "Dreamland",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/ad/3c/21ad3c4d-901a-734e-9177-62fa561bbfc8/887158543180_Cover.jpg/768x768bb.jpg",
-            "artistId": 17877
-          },
           "70056558": {
             "id": 70056558,
             "name": "mode avion",
@@ -4073,6 +4031,12 @@
             "name": "Coming Up Roses",
             "image": "https://i.scdn.co/image/ab67616d0000b27369ffaf48b0428b37886bbe9b",
             "artistId": 93879
+          },
+          "2073012": {
+            "id": 2073012,
+            "name": "Viva La Vida",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/78/48/0578486c-296b-3855-69a2-2925db01196c/190295978600.jpg/768x768bb.jpg",
+            "artistId": 779
           }
         }
       },
@@ -4873,15 +4837,15 @@
     "week": [
       {
         "name": "gab",
-        "streams": 265
-      },
-      {
-        "name": "peter",
-        "streams": 241
+        "streams": 270
       },
       {
         "name": "benny",
-        "streams": 238
+        "streams": 253
+      },
+      {
+        "name": "peter",
+        "streams": 234
       },
       {
         "name": "leo",
@@ -4895,15 +4859,15 @@
     "month": [
       {
         "name": "gab",
-        "streams": 248
+        "streams": 253
       },
       {
         "name": "benny",
-        "streams": 221
+        "streams": 236
       },
       {
         "name": "peter",
-        "streams": 206
+        "streams": 207
       },
       {
         "name": "leo",
@@ -4934,18 +4898,18 @@
     },
     "gab": {
       "week": {
-        "streams": 265,
-        "durationMs": 51458426,
-        "minutes": 857,
+        "streams": 270,
+        "durationMs": 52495033,
+        "minutes": 874,
         "hours": 14,
-        "avgPerDay": 37.9
+        "avgPerDay": 38.6
       },
       "month": {
-        "streams": 248,
-        "durationMs": 47785588,
-        "minutes": 796,
+        "streams": 253,
+        "durationMs": 48822195,
+        "minutes": 813,
         "hours": 13,
-        "avgPerDay": 49.6
+        "avgPerDay": 42.2
       }
     },
     "savio": {
@@ -4966,34 +4930,34 @@
     },
     "benny": {
       "week": {
-        "streams": 238,
-        "durationMs": 47410515,
-        "minutes": 790,
-        "hours": 13,
-        "avgPerDay": 34.0
+        "streams": 253,
+        "durationMs": 50407302,
+        "minutes": 840,
+        "hours": 14,
+        "avgPerDay": 36.1
       },
       "month": {
-        "streams": 221,
-        "durationMs": 43396935,
-        "minutes": 723,
+        "streams": 236,
+        "durationMs": 46393722,
+        "minutes": 773,
         "hours": 12,
-        "avgPerDay": 44.2
+        "avgPerDay": 39.3
       }
     },
     "peter": {
       "week": {
-        "streams": 241,
-        "durationMs": 48327218,
-        "minutes": 805,
+        "streams": 234,
+        "durationMs": 46962396,
+        "minutes": 782,
         "hours": 13,
-        "avgPerDay": 34.4
+        "avgPerDay": 33.4
       },
       "month": {
-        "streams": 206,
-        "durationMs": 40729661,
-        "minutes": 678,
+        "streams": 207,
+        "durationMs": 40974576,
+        "minutes": 682,
         "hours": 11,
-        "avgPerDay": 41.2
+        "avgPerDay": 34.5
       }
     }
   },
@@ -5001,7 +4965,7 @@
     "leo": 0,
     "gab": 100,
     "savio": 0,
-    "benny": 2,
-    "peter": 146
+    "benny": 8,
+    "peter": 204
   }
 }
