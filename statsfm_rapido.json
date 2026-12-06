@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-06T01:56:02.921012+00:00",
-  "lastUpdateBR": "2026-12-05T22:56:02.921019-03:00",
+  "lastUpdate": "2026-12-06T09:40:08.743637+00:00",
+  "lastUpdateBR": "2026-12-06T06:40:08.743642-03:00",
   "nowPlaying": {
     "leo": {
       "track": null,
@@ -55,23 +55,23 @@
       "spotifyId": null,
       "appleMusicId": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/5a/da/0e5ada8d-046b-2685-3a81-8160eaa54f5f/093624831402.jpg/768x768bb.jpg",
-      "isNow": true,
+      "isNow": false,
       "timestamp": "2026-12-06T01:53:05.644Z"
     },
     "peter": {
-      "track": "Numb",
+      "track": "Vanish Into You",
       "artists": [
-        "MARINA"
+        "Lady Gaga"
       ],
-      "id": 1190419,
-      "albumId": 118560,
-      "albumName": "The Family Jewels",
+      "id": 310170971,
+      "albumId": 49913031,
+      "albumName": "MAYHEM",
       "albumArtist": null,
       "spotifyId": null,
-      "appleMusicId": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/be/db/d5/mzi.ogksewov.jpg/768x768bb.jpg",
+      "appleMusicId": "1792667011",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/84/91/e28491e5-be96-fab8-7968-b3e972a1a5da/25UMGIM07433.rgb.jpg/768x768bb.jpg",
       "isNow": false,
-      "timestamp": "2026-12-05T22:35:30.781Z"
+      "timestamp": "2026-12-05T23:26:19.640Z"
     }
   },
   "recent": {
@@ -384,6 +384,21 @@
     ],
     "peter": [
       {
+        "track": "Vanish Into You",
+        "artists": [
+          "Lady Gaga"
+        ],
+        "playedAt": "2026-12-05T23:26:19.640Z",
+        "id": 310170971,
+        "albumId": 49913031,
+        "albumName": "MAYHEM",
+        "albumArtistId": null,
+        "albumArtist": null,
+        "spotifyId": null,
+        "appleMusicId": "1792667011",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/84/91/e28491e5-be96-fab8-7968-b3e972a1a5da/25UMGIM07433.rgb.jpg/768x768bb.jpg"
+      },
+      {
         "track": "Numb",
         "artists": [
           "MARINA"
@@ -517,29 +532,14 @@
         "spotifyId": null,
         "appleMusicId": null,
         "image": "https://i.scdn.co/image/ab67616d0000b273a203feb119f245b11544de9a"
-      },
-      {
-        "track": "Fantasize",
-        "artists": [
-          "ADÉLA"
-        ],
-        "playedAt": "2026-12-05T13:09:04.379Z",
-        "id": 363994648,
-        "albumId": 68821674,
-        "albumName": "PRIMA",
-        "albumArtistId": null,
-        "albumArtist": null,
-        "spotifyId": null,
-        "appleMusicId": null,
-        "image": "https://i.scdn.co/image/ab67616d0000b2735602838658d2baef0bf34c1c"
       }
     ]
   },
   "daily": {
     "leo": 0,
-    "gab": 144,
+    "gab": 0,
     "savio": 0,
-    "benny": 56,
-    "peter": 15
+    "benny": 0,
+    "peter": 0
   }
 }
