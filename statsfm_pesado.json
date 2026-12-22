@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-22T02:41:11.029982+00:00",
-  "lastUpdateBR": "2026-12-21T23:41:11.029988-03:00",
+  "lastUpdate": "2026-12-22T10:17:59.759414+00:00",
+  "lastUpdateBR": "2026-12-22T07:17:59.759419-03:00",
   "profiles": {
     "leo": {
       "displayName": "leo saquetto",
@@ -51,7 +51,7 @@
           },
           {
             "name": "KAROL G",
-            "streams": 49,
+            "streams": 48,
             "id": 29,
             "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06"
           },
@@ -63,7 +63,7 @@
           },
           {
             "name": "Charli xcx",
-            "streams": 24,
+            "streams": 23,
             "id": 355,
             "image": "https://i.scdn.co/image/ab676161000051746fa76436a2bba83b9f1d6fd1"
           },
@@ -92,16 +92,16 @@
             "image": "https://i.scdn.co/image/ab67616100005174eefdef74a162b2913094ad9c"
           },
           {
-            "name": "Slayer",
-            "streams": 10,
-            "id": 34857,
-            "image": "https://i.scdn.co/image/643c0c72a9e44c2b65f0b9af158f525d55a15988"
-          },
-          {
             "name": "ROSALÍA",
             "streams": 8,
             "id": 99782,
             "image": "https://i.scdn.co/image/ab676161000051749354faf80eb87961466edfbf"
+          },
+          {
+            "name": "Slayer",
+            "streams": 9,
+            "id": 34857,
+            "image": "https://i.scdn.co/image/643c0c72a9e44c2b65f0b9af158f525d55a15988"
           },
           {
             "name": "Zedd",
@@ -450,25 +450,30 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/9f/ba/729fba0d-61b4-5582-85bc-548fa1644887/26UM1IM51134.rgb.jpg/768x768bb.jpg"
           },
           {
-            "id": 320191292,
-            "name": "Canción 20",
+            "id": 76611917,
+            "name": "QLONA",
             "artists": [
               {
                 "id": 29,
                 "name": "KAROL G"
+              },
+              {
+                "id": 560216,
+                "name": "Peso Pluma"
               }
             ],
             "artistIds": [
-              29
+              29,
+              560216
             ],
-            "albumId": 56724389,
-            "albumName": "Tropicoqueta",
+            "albumId": 15695644,
+            "albumName": "QLONA",
             "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/39/f5/1e39f58c-e5c1-6431-d6ed-d6c32e29d63f/25UMGIM79234.rgb.jpg/768x768bb.jpg",
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/dd/a7/37dda7e2-c4eb-0a19-fa01-1248bc3146c7/23UMGIM95386.rgb.jpg/768x768bb.jpg",
             "spotifyId": null,
-            "appleMusicId": "1819545680",
-            "streams": 7,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/39/f5/1e39f58c-e5c1-6431-d6ed-d6c32e29d63f/25UMGIM79234.rgb.jpg/768x768bb.jpg"
+            "appleMusicId": "1702925239",
+            "streams": 6,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/dd/a7/37dda7e2-c4eb-0a19-fa01-1248bc3146c7/23UMGIM95386.rgb.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -509,16 +514,8 @@
             "name": "Tropicoqueta",
             "artist": "KAROL G",
             "artistId": 29,
-            "streams": 17,
+            "streams": 16,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/39/f5/1e39f58c-e5c1-6431-d6ed-d6c32e29d63f/25UMGIM79234.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 25112455,
-            "name": "Reign In Blood",
-            "artist": "Slayer",
-            "artistId": 34857,
-            "streams": 10,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/d3/47/91d3474e-6ee4-be52-67a7-4c4a746153a3/00602547577634.rgb.jpg/768x768bb.jpg"
           },
           {
             "id": 15612410,
@@ -535,6 +532,14 @@
             "artistId": 99782,
             "streams": 8,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/ae/80/95ae8046-a6b9-e493-0def-5ae33d63f43a/196873722672.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 25112455,
+            "name": "Reign In Blood",
+            "artist": "Slayer",
+            "artistId": 34857,
+            "streams": 9,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/d3/47/91d3474e-6ee4-be52-67a7-4c4a746153a3/00602547577634.rgb.jpg/768x768bb.jpg"
           },
           {
             "id": 6313,
@@ -634,15 +639,15 @@
             "name": "Tate McRae",
             "image": "https://i.scdn.co/image/ab67616100005174eefdef74a162b2913094ad9c"
           },
-          "34857": {
-            "id": 34857,
-            "name": "Slayer",
-            "image": "https://i.scdn.co/image/643c0c72a9e44c2b65f0b9af158f525d55a15988"
-          },
           "99782": {
             "id": 99782,
             "name": "ROSALÍA",
             "image": "https://i.scdn.co/image/ab676161000051749354faf80eb87961466edfbf"
+          },
+          "34857": {
+            "id": 34857,
+            "name": "Slayer",
+            "image": "https://i.scdn.co/image/643c0c72a9e44c2b65f0b9af158f525d55a15988"
           },
           "2085": {
             "id": 2085,
@@ -706,13 +711,6 @@
             "artistName": "KAROL G",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/39/f5/1e39f58c-e5c1-6431-d6ed-d6c32e29d63f/25UMGIM79234.rgb.jpg/768x768bb.jpg"
           },
-          "25112455": {
-            "id": 25112455,
-            "name": "Reign In Blood",
-            "artistId": 34857,
-            "artistName": "Slayer",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/d3/47/91d3474e-6ee4-be52-67a7-4c4a746153a3/00602547577634.rgb.jpg/768x768bb.jpg"
-          },
           "15612410": {
             "id": 15612410,
             "name": "MAÑANA SERÁ BONITO (BICHOTA SEASON)",
@@ -726,6 +724,13 @@
             "artistId": 99782,
             "artistName": "ROSALÍA",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/ae/80/95ae8046-a6b9-e493-0def-5ae33d63f43a/196873722672.jpg/768x768bb.jpg"
+          },
+          "25112455": {
+            "id": 25112455,
+            "name": "Reign In Blood",
+            "artistId": 34857,
+            "artistName": "Slayer",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/d3/47/91d3474e-6ee4-be52-67a7-4c4a746153a3/00602547577634.rgb.jpg/768x768bb.jpg"
           },
           "6313": {
             "id": 6313,
@@ -780,6 +785,12 @@
             "name": "hate that i made you love me (live from the eternal sunshine tour)",
             "image": "https://i.scdn.co/image/ab67616d0000b273ae1b5ff82f83c4d8b4274edb",
             "artistId": 25059
+          },
+          "15695644": {
+            "id": 15695644,
+            "name": "QLONA",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/dd/a7/37dda7e2-c4eb-0a19-fa01-1248bc3146c7/23UMGIM95386.rgb.jpg/768x768bb.jpg",
+            "artistId": 29
           }
         }
       },
@@ -4790,7 +4801,7 @@
       },
       {
         "name": "gab",
-        "streams": 339
+        "streams": 336
       },
       {
         "name": "peter",
@@ -4847,18 +4858,18 @@
     },
     "gab": {
       "week": {
-        "streams": 339,
-        "durationMs": 66989464,
-        "minutes": 1116,
+        "streams": 336,
+        "durationMs": 66348804,
+        "minutes": 1105,
         "hours": 18,
-        "avgPerDay": 48.4
+        "avgPerDay": 48.0
       },
       "month": {
         "streams": 892,
         "durationMs": 177910438,
         "minutes": 2965,
         "hours": 49,
-        "avgPerDay": 42.5
+        "avgPerDay": 40.5
       }
     },
     "savio": {
@@ -4890,7 +4901,7 @@
         "durationMs": 241211055,
         "minutes": 4020,
         "hours": 67,
-        "avgPerDay": 59.8
+        "avgPerDay": 57.1
       }
     },
     "peter": {
@@ -4906,13 +4917,13 @@
         "durationMs": 182919396,
         "minutes": 3048,
         "hours": 50,
-        "avgPerDay": 42.7
+        "avgPerDay": 40.8
       }
     }
   },
   "diffs": {
     "leo": 0,
-    "gab": 38,
+    "gab": 36,
     "savio": 0,
     "benny": -9,
     "peter": -13
