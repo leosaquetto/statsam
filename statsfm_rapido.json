@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-25T23:15:29.801406+00:00",
-  "lastUpdateBR": "2026-12-25T20:15:29.801412-03:00",
+  "lastUpdate": "2026-12-26T03:02:19.046190+00:00",
+  "lastUpdateBR": "2026-12-26T00:02:19.046195-03:00",
   "nowPlaying": {
     "leo": {
       "track": null,
@@ -67,22 +67,22 @@
       "appleMusicId": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/8a/8d/a38a8de5-ae11-154c-dca5-221e6549caee/24UMGIM44778.rgb.jpg/768x768bb.jpg",
       "isNow": false,
-      "timestamp": "2026-12-25T19:19:40.834Z"
+      "timestamp": "2026-12-25T19:30:23.545Z"
     },
     "peter": {
-      "track": "Mad",
+      "track": "Emotion",
       "artists": [
-        "Ne-Yo"
+        "Destiny's Child"
       ],
-      "id": 9170,
-      "albumId": 139781,
-      "albumName": "Year Of The Gentleman",
+      "id": 506643,
+      "albumId": 46484,
+      "albumName": "#1's",
       "albumArtist": null,
       "spotifyId": null,
       "appleMusicId": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/09/35/ab0935c1-c179-3dd9-791c-cb912099d2ee/08UMGIM27299.rgb.jpg/768x768bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/9b/03/089b030f-e2fb-5cda-ab14-df702c0cd6be/888880941176.jpg/768x768bb.jpg",
       "isNow": false,
-      "timestamp": "2026-12-25T00:27:07.926Z"
+      "timestamp": "2026-12-25T00:31:46.107Z"
     }
   },
   "recent": {
@@ -259,6 +259,21 @@
         "artists": [
           "Taylor Swift"
         ],
+        "playedAt": "2026-12-25T19:30:23.545Z",
+        "id": 213784346,
+        "albumId": 25896338,
+        "albumName": "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
+        "albumArtistId": null,
+        "albumArtist": null,
+        "spotifyId": null,
+        "appleMusicId": null,
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/8a/8d/a38a8de5-ae11-154c-dca5-221e6549caee/24UMGIM44778.rgb.jpg/768x768bb.jpg"
+      },
+      {
+        "track": "Who’s Afraid of Little Old Me?",
+        "artists": [
+          "Taylor Swift"
+        ],
         "playedAt": "2026-12-25T19:19:40.834Z",
         "id": 213784346,
         "albumId": 25896338,
@@ -397,27 +412,24 @@
         "spotifyId": null,
         "appleMusicId": null,
         "image": "https://i.scdn.co/image/ab67616d0000b273cb98f69e53e890fd816e81f2"
-      },
+      }
+    ],
+    "peter": [
       {
-        "track": "Hootie Frutti - PEDRO SAMPAIO Remix",
+        "track": "Emotion",
         "artists": [
-          "Mc Gw",
-          "PEDRO SAMPAIO",
-          "Clementaum",
-          "KATSEYE"
+          "Destiny's Child"
         ],
-        "playedAt": "2026-12-25T18:37:48.768Z",
-        "id": 367032624,
-        "albumId": 69922126,
-        "albumName": "Hootie Frutti (PEDRO SAMPAIO Remix)",
+        "playedAt": "2026-12-25T00:31:46.107Z",
+        "id": 506643,
+        "albumId": 46484,
+        "albumName": "#1's",
         "albumArtistId": null,
         "albumArtist": null,
         "spotifyId": null,
         "appleMusicId": null,
-        "image": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
-      }
-    ],
-    "peter": [
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/9b/03/089b030f-e2fb-5cda-ab14-df702c0cd6be/888880941176.jpg/768x768bb.jpg"
+      },
       {
         "track": "Mad",
         "artists": [
@@ -553,29 +565,14 @@
         "spotifyId": null,
         "appleMusicId": null,
         "image": "https://i.scdn.co/image/ab6742d3000053b737d299d1ffef69ba1d6d5f83"
-      },
-      {
-        "track": "Forever",
-        "artists": [
-          "Mariah Carey"
-        ],
-        "playedAt": "2026-12-24T23:23:33.317Z",
-        "id": 288333,
-        "albumId": 55873428,
-        "albumName": "Forever (Live)",
-        "albumArtistId": null,
-        "albumArtist": null,
-        "spotifyId": null,
-        "appleMusicId": null,
-        "image": "https://i.scdn.co/image/ab6742d3000053b79c260441a6c830a1f56f751c"
       }
     ]
   },
   "daily": {
     "leo": 0,
-    "gab": 1,
+    "gab": 0,
     "savio": 0,
-    "benny": 55,
+    "benny": 0,
     "peter": 0
   }
 }
