@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2027-01-01T17:28:13.938237+00:00",
-  "lastUpdateBR": "2027-01-01T14:28:13.938243-03:00",
+  "lastUpdate": "2027-01-02T06:25:29.573653+00:00",
+  "lastUpdateBR": "2027-01-02T03:25:29.573659-03:00",
   "profiles": {
     "leo": {
       "displayName": "leo saquetto",
@@ -51,7 +51,7 @@
           },
           {
             "name": "Ariana Grande",
-            "streams": 78,
+            "streams": 84,
             "id": 25059,
             "image": "https://i.scdn.co/image/ab6761610000517468412f2d0177a9ebc265ff58"
           },
@@ -75,25 +75,25 @@
           },
           {
             "name": "Mc Livinho",
-            "streams": 5,
+            "streams": 4,
             "id": 93980,
             "image": "https://i.scdn.co/image/ab6761610000517471117ef1e65ca2516bb1f7c3"
           },
           {
             "name": "Mc Lele JP",
-            "streams": 5,
+            "streams": 4,
             "id": 244441,
             "image": "https://i.scdn.co/image/ab67616100005174ab3d035db1a0b162676cef82"
           },
           {
             "name": "DG e Batidão Stronda",
-            "streams": 5,
+            "streams": 4,
             "id": 357339,
             "image": "https://i.scdn.co/image/ab67616100005174b1b6298b4208d4b9efa31953"
           },
           {
             "name": "MC Jvila",
-            "streams": 5,
+            "streams": 4,
             "id": 4755985,
             "image": "https://i.scdn.co/image/ab676161000051742c1b401247d1ac78fca53af1"
           },
@@ -135,6 +135,37 @@
           }
         ],
         "tracks": [
+          {
+            "id": 364405531,
+            "name": "BbY WOW",
+            "artists": [
+              {
+                "id": 29,
+                "name": "KAROL G"
+              },
+              {
+                "id": 135232,
+                "name": "rusowsky"
+              },
+              {
+                "id": 590871,
+                "name": "Judeline"
+              }
+            ],
+            "artistIds": [
+              29,
+              135232,
+              590871
+            ],
+            "albumId": 69826863,
+            "albumName": "BbY WOW",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273a6b1ebd70d46f03b2e537a7e",
+            "spotifyId": null,
+            "appleMusicId": "6816228072",
+            "streams": 10,
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6b1ebd70d46f03b2e537a7e"
+          },
           {
             "id": 369870725,
             "name": "Resenha no 011",
@@ -208,39 +239,8 @@
             "albumImage": "https://i.scdn.co/image/ab67616d0000b273c92c4e9886cd10bc559149e9",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 5,
+            "streams": 4,
             "image": "https://i.scdn.co/image/ab67616d0000b273c92c4e9886cd10bc559149e9"
-          },
-          {
-            "id": 364405531,
-            "name": "BbY WOW",
-            "artists": [
-              {
-                "id": 29,
-                "name": "KAROL G"
-              },
-              {
-                "id": 135232,
-                "name": "rusowsky"
-              },
-              {
-                "id": 590871,
-                "name": "Judeline"
-              }
-            ],
-            "artistIds": [
-              29,
-              135232,
-              590871
-            ],
-            "albumId": 69826863,
-            "albumName": "BbY WOW",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273a6b1ebd70d46f03b2e537a7e",
-            "spotifyId": null,
-            "appleMusicId": "6816228072",
-            "streams": 10,
-            "image": "https://i.scdn.co/image/ab67616d0000b273a6b1ebd70d46f03b2e537a7e"
           },
           {
             "id": 370324628,
@@ -604,6 +604,14 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/01/44/9b0144e6-21ae-b53f-2b25-ef6c594b18a3/22UM1IM38716.rgb.jpg/768x768bb.jpg"
           },
           {
+            "id": 69790738,
+            "name": "petal – the complete live album",
+            "artist": "Ariana Grande",
+            "artistId": 25059,
+            "streams": 13,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
+          },
+          {
             "id": 59535698,
             "name": "Turnê Radical Optimism Brasil - Setlist Oficial",
             "artist": "Unknown",
@@ -642,14 +650,6 @@
             "artistId": 355,
             "streams": 8,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ff/13/a4ff136b-029a-05f0-e9b0-e7a7a8673063/190296144820.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 69790738,
-            "name": "petal – the complete live album",
-            "artist": "Ariana Grande",
-            "artistId": 25059,
-            "streams": 7,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
           },
           {
             "id": 67632328,
@@ -744,6 +744,14 @@
             "name": "ROSALÍA",
             "image": "https://i.scdn.co/image/ab676161000051749354faf80eb87961466edfbf"
           },
+          "135232": {
+            "id": 135232,
+            "name": "rusowsky"
+          },
+          "590871": {
+            "id": 590871,
+            "name": "Judeline"
+          },
           "161": {
             "id": 161,
             "name": "Gaab"
@@ -775,14 +783,6 @@
           "31420787": {
             "id": 31420787,
             "name": "Iguzin"
-          },
-          "135232": {
-            "id": 135232,
-            "name": "rusowsky"
-          },
-          "590871": {
-            "id": 590871,
-            "name": "Judeline"
           },
           "362": {
             "id": 362,
@@ -839,6 +839,13 @@
             "artistName": "KAROL G",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/01/44/9b0144e6-21ae-b53f-2b25-ef6c594b18a3/22UM1IM38716.rgb.jpg/768x768bb.jpg"
           },
+          "69790738": {
+            "id": 69790738,
+            "name": "petal – the complete live album",
+            "artistId": 25059,
+            "artistName": "Ariana Grande",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
+          },
           "59535698": {
             "id": 59535698,
             "name": "Turnê Radical Optimism Brasil - Setlist Oficial",
@@ -873,13 +880,6 @@
             "artistName": "Charli xcx",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ff/13/a4ff136b-029a-05f0-e9b0-e7a7a8673063/190296144820.jpg/768x768bb.jpg"
           },
-          "69790738": {
-            "id": 69790738,
-            "name": "petal – the complete live album",
-            "artistId": 25059,
-            "artistName": "Ariana Grande",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
-          },
           "67632328": {
             "id": 67632328,
             "name": "Music, Fashion, Film",
@@ -894,17 +894,17 @@
             "artistName": "Charli xcx",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/37/8a/24378ac7-ed22-91b7-ffe1-42b9fe0ad839/190295370152.jpg/768x768bb.jpg"
           },
-          "70971260": {
-            "id": 70971260,
-            "name": "Resenha no 011",
-            "image": "https://i.scdn.co/image/ab67616d0000b273c92c4e9886cd10bc559149e9",
-            "artistId": 161
-          },
           "69826863": {
             "id": 69826863,
             "name": "BbY WOW",
             "image": "https://i.scdn.co/image/ab67616d0000b273a6b1ebd70d46f03b2e537a7e",
             "artistId": 29
+          },
+          "70971260": {
+            "id": 70971260,
+            "name": "Resenha no 011",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c92c4e9886cd10bc559149e9",
+            "artistId": 161
           },
           "15385286": {
             "id": 15385286,
@@ -918,7 +918,7 @@
         "artists": [
           {
             "name": "Ariana Grande",
-            "streams": 7,
+            "streams": 13,
             "id": 25059,
             "image": "https://i.scdn.co/image/ab6761610000517468412f2d0177a9ebc265ff58"
           }
@@ -942,7 +942,7 @@
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg",
             "spotifyId": null,
             "appleMusicId": "6808818906",
-            "streams": 1,
+            "streams": 2,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg"
           },
           {
@@ -963,8 +963,92 @@
             "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg",
             "spotifyId": null,
             "appleMusicId": "6848363936",
-            "streams": 1,
+            "streams": 2,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 362259816,
+            "name": "hate that i made you love me - live from rehearsal",
+            "artists": [
+              {
+                "id": 25059,
+                "name": "Ariana Grande"
+              }
+            ],
+            "artistIds": [
+              25059
+            ],
+            "albumId": 67540707,
+            "albumName": "hate that i made you love me",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273786460e2ff0e75fda07a770c",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 2,
+            "image": "https://i.scdn.co/image/ab67616d0000b273786460e2ff0e75fda07a770c"
+          },
+          {
+            "id": 371716379,
+            "name": "petal (live)",
+            "artists": [
+              {
+                "id": 25059,
+                "name": "Ariana Grande"
+              }
+            ],
+            "artistIds": [
+              25059
+            ],
+            "albumId": 69790738,
+            "albumName": "petal – the complete live album",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "6848363934",
+            "streams": 2,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 366669598,
+            "name": "big feelings (live)",
+            "artists": [
+              {
+                "id": 25059,
+                "name": "Ariana Grande"
+              }
+            ],
+            "artistIds": [
+              25059
+            ],
+            "albumId": 69790738,
+            "albumName": "petal – the complete live album",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "6808819044",
+            "streams": 2,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 366669584,
+            "name": "stay (live)",
+            "artists": [
+              {
+                "id": 25059,
+                "name": "Ariana Grande"
+              }
+            ],
+            "artistIds": [
+              25059
+            ],
+            "albumId": 69790738,
+            "albumName": "petal – the complete live album",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "6808818914",
+            "streams": 2,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg"
           },
           {
             "id": 366669601,
@@ -986,90 +1070,6 @@
             "appleMusicId": "6808819045",
             "streams": 1,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 362259816,
-            "name": "hate that i made you love me - live from rehearsal",
-            "artists": [
-              {
-                "id": 25059,
-                "name": "Ariana Grande"
-              }
-            ],
-            "artistIds": [
-              25059
-            ],
-            "albumId": 67540707,
-            "albumName": "hate that i made you love me",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273786460e2ff0e75fda07a770c",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 1,
-            "image": "https://i.scdn.co/image/ab67616d0000b273786460e2ff0e75fda07a770c"
-          },
-          {
-            "id": 371716379,
-            "name": "petal (live)",
-            "artists": [
-              {
-                "id": 25059,
-                "name": "Ariana Grande"
-              }
-            ],
-            "artistIds": [
-              25059
-            ],
-            "albumId": 69790738,
-            "albumName": "petal – the complete live album",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "6848363934",
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 366669598,
-            "name": "big feelings (live)",
-            "artists": [
-              {
-                "id": 25059,
-                "name": "Ariana Grande"
-              }
-            ],
-            "artistIds": [
-              25059
-            ],
-            "albumId": 69790738,
-            "albumName": "petal – the complete live album",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "6808819044",
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 366669584,
-            "name": "stay (live)",
-            "artists": [
-              {
-                "id": 25059,
-                "name": "Ariana Grande"
-              }
-            ],
-            "artistIds": [
-              25059
-            ],
-            "albumId": 69790738,
-            "albumName": "petal – the complete live album",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "6808818914",
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/0b/78/c10b784a-3a23-6dd3-d68d-929cf7ef7856/26UM1IM14714.rgb.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -1078,7 +1078,7 @@
             "name": "petal – the complete live album",
             "artist": "Ariana Grande",
             "artistId": 25059,
-            "streams": 7,
+            "streams": 13,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/26/ee/5f26ee0b-0cd5-e5a1-5d02-51cfba087575/26UM1IM14714.rgb.jpg/768x768bb.jpg"
           }
         ],
@@ -1133,33 +1133,27 @@
           },
           {
             "name": "Linkin Park",
-            "streams": 55,
+            "streams": 54,
             "id": 34844,
             "image": "https://i.scdn.co/image/ab67616100005174527d95dabbe8b8b527e8136f"
           },
           {
             "name": "PEDRO SAMPAIO",
-            "streams": 51,
+            "streams": 47,
             "id": 244483,
             "image": "https://i.scdn.co/image/ab6761610000517400c4711598d624ac9bb42b6b"
           },
           {
             "name": "Luísa Sonza",
-            "streams": 34,
+            "streams": 28,
             "id": 78065,
             "image": "https://i.scdn.co/image/ab67616100005174d6ee3bc21789280f618fb618"
           },
           {
             "name": "Anitta",
-            "streams": 28,
+            "streams": 27,
             "id": 28101392,
             "image": "https://i.scdn.co/image/ab67616100005174c971a5b58d274b9ae7c467af"
-          },
-          {
-            "name": "Mc Gw",
-            "streams": 25,
-            "id": 106628,
-            "image": "https://i.scdn.co/image/ab67616100005174a5c9a915be3bb408e03aa855"
           },
           {
             "name": "Slayyyter",
@@ -1168,22 +1162,28 @@
             "image": "https://i.scdn.co/image/ab67616100005174d475efee7c254f7e77a2d306"
           },
           {
+            "name": "Mc Gw",
+            "streams": 22,
+            "id": 106628,
+            "image": "https://i.scdn.co/image/ab67616100005174a5c9a915be3bb408e03aa855"
+          },
+          {
             "name": "Doja Cat",
             "streams": 20,
             "id": 93881,
             "image": "https://i.scdn.co/image/ab676161000051748a0644455ebfa7d3976f5101"
           },
           {
-            "name": "DENNIS",
-            "streams": 18,
-            "id": 20028,
-            "image": "https://i.scdn.co/image/ab676161000051747d9a79e17b704c3fe5925f21"
-          },
-          {
             "name": "Charlie Brown Jr.",
             "streams": 17,
             "id": 302593,
             "image": "https://i.scdn.co/image/ab6761610000517467bc48f32d1cc16497865361"
+          },
+          {
+            "name": "DENNIS",
+            "streams": 16,
+            "id": 20028,
+            "image": "https://i.scdn.co/image/ab676161000051747d9a79e17b704c3fe5925f21"
           },
           {
             "name": "ADÉLA",
@@ -1193,13 +1193,13 @@
           },
           {
             "name": "Pabllo Vittar",
-            "streams": 15,
+            "streams": 14,
             "id": 54473,
             "image": "https://i.scdn.co/image/ab67616100005174ab9507e040ce2dbce0b2a349"
           },
           {
             "name": "Melody",
-            "streams": 15,
+            "streams": 14,
             "id": 355245,
             "image": "https://i.scdn.co/image/ab676161000051746f3a927865139f4ffabc4bad"
           },
@@ -1210,10 +1210,10 @@
             "image": "https://i.scdn.co/image/ab67616100005174cbfb8295e334da7f2c8b4bff"
           },
           {
-            "name": "Clementaum",
-            "streams": 13,
-            "id": 4581469,
-            "image": "https://i.scdn.co/image/ab6761610000517479e6c010ce5b4861c81bffaf"
+            "name": "NX Zero",
+            "streams": 12,
+            "id": 20263,
+            "image": "https://i.scdn.co/image/ab6761610000517426af884ba5e1ccc77d1a4ba4"
           }
         ],
         "tracks": [
@@ -1271,7 +1271,7 @@
             "albumImage": "https://i.scdn.co/image/ab67616d0000b273da128239d910be0fde78c64e",
             "spotifyId": null,
             "appleMusicId": "6835719611",
-            "streams": 12,
+            "streams": 11,
             "image": "https://i.scdn.co/image/ab67616d0000b273da128239d910be0fde78c64e"
           },
           {
@@ -1359,78 +1359,6 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/a5/dc/b6a5dc02-80bf-1f9f-7be9-69fae2bb63cf/0.jpg/768x768bb.jpg"
           },
           {
-            "id": 287736286,
-            "name": "BOTA UM FUNK",
-            "artists": [
-              {
-                "id": 236662,
-                "name": "???"
-              },
-              {
-                "id": 244483,
-                "name": "PEDRO SAMPAIO"
-              },
-              {
-                "id": 16087376,
-                "name": "Mc Gw"
-              },
-              {
-                "id": 28101392,
-                "name": "Anitta"
-              }
-            ],
-            "artistIds": [
-              236662,
-              244483,
-              16087376,
-              28101392
-            ],
-            "albumId": 28633233,
-            "albumName": "ASTRO",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/e6/02/f2e6023d-d0dd-8006-d7d7-cddf753bc49f/5021732449290.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 7,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/e6/02/f2e6023d-d0dd-8006-d7d7-cddf753bc49f/5021732449290.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 291499943,
-            "name": "KAWASAKI",
-            "artists": [
-              {
-                "id": 490983,
-                "name": "Urias"
-              },
-              {
-                "id": 3003695,
-                "name": "WES"
-              },
-              {
-                "id": 3093884,
-                "name": "Lastra"
-              },
-              {
-                "id": 7340458,
-                "name": "CARLO"
-              }
-            ],
-            "artistIds": [
-              490983,
-              3003695,
-              3093884,
-              7340458
-            ],
-            "albumId": 29145446,
-            "albumName": "KAWASAKI",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/08/33/ac083365-5064-56f2-004d-ba0b6fc85bc8/1963622870613_cover.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 7,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/08/33/ac083365-5064-56f2-004d-ba0b6fc85bc8/1963622870613_cover.jpg/768x768bb.jpg"
-          },
-          {
             "id": 352076164,
             "name": "Leak It",
             "artists": [
@@ -1450,32 +1378,6 @@
             "appleMusicId": "1881685399",
             "streams": 7,
             "image": "https://i.scdn.co/image/ab67616d0000b273ca22a8f600a5e981d0161d8f"
-          },
-          {
-            "id": 367032624,
-            "name": "Hootie Frutti (feat. Mc Gw & Clementaum) [PEDRO SAMPAIO Remix]",
-            "artists": [
-              {
-                "id": 244483,
-                "name": "PEDRO SAMPAIO"
-              },
-              {
-                "id": 16047769,
-                "name": "KATSEYE"
-              }
-            ],
-            "artistIds": [
-              244483,
-              16047769
-            ],
-            "albumId": 69929420,
-            "albumName": "Hootie Frutti (feat. Mc Gw & Clementaum) [PEDRO SAMPAIO Remix] - Single",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c8/b1/3bc8b136-3f80-6cdf-af32-4081eef79aa4/ticket.wacidjhy.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "6817496558",
-            "streams": 7,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c8/b1/3bc8b136-3f80-6cdf-af32-4081eef79aa4/ticket.wacidjhy.jpg/768x768bb.jpg"
           },
           {
             "id": 1415184,
@@ -1520,56 +1422,76 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/a5/dc/b6a5dc02-80bf-1f9f-7be9-69fae2bb63cf/0.jpg/768x768bb.jpg"
           },
           {
-            "id": 83097280,
-            "name": "Sou Musa do Verão",
+            "id": 287736286,
+            "name": "BOTA UM FUNK",
             "artists": [
               {
-                "id": 2513,
-                "name": "Marshmello"
+                "id": 236662,
+                "name": "???"
               },
               {
-                "id": 78065,
-                "name": "Luísa Sonza"
+                "id": 244483,
+                "name": "PEDRO SAMPAIO"
+              },
+              {
+                "id": 16087376,
+                "name": "Mc Gw"
+              },
+              {
+                "id": 28101392,
+                "name": "Anitta"
               }
             ],
             "artistIds": [
-              2513,
-              78065
+              236662,
+              244483,
+              16087376,
+              28101392
             ],
-            "albumId": 17265790,
-            "albumName": "Sugar Papi",
+            "albumId": 28633233,
+            "albumName": "ASTRO",
             "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/f0/39/94f03976-2951-7510-cc18-1f9796c90d7e/196871525596.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "1713451417",
-            "streams": 6,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/f0/39/94f03976-2951-7510-cc18-1f9796c90d7e/196871525596.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 310451333,
-            "name": "MOTINHA 2.0 (Mete Marcha)",
-            "artists": [
-              {
-                "id": 20028,
-                "name": "DENNIS"
-              },
-              {
-                "id": 78065,
-                "name": "Luísa Sonza"
-              }
-            ],
-            "artistIds": [
-              20028,
-              78065
-            ],
-            "albumId": 50179099,
-            "albumName": "MOTINHA 2.0 (Mete Marcha)",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b2731c390053af32c7866db2ca1c",
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/e6/02/f2e6023d-d0dd-8006-d7d7-cddf753bc49f/5021732449290.jpg/768x768bb.jpg",
             "spotifyId": null,
             "appleMusicId": null,
             "streams": 6,
-            "image": "https://i.scdn.co/image/ab67616d0000b2731c390053af32c7866db2ca1c"
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/e6/02/f2e6023d-d0dd-8006-d7d7-cddf753bc49f/5021732449290.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 291499943,
+            "name": "KAWASAKI",
+            "artists": [
+              {
+                "id": 490983,
+                "name": "Urias"
+              },
+              {
+                "id": 3003695,
+                "name": "WES"
+              },
+              {
+                "id": 3093884,
+                "name": "Lastra"
+              },
+              {
+                "id": 7340458,
+                "name": "CARLO"
+              }
+            ],
+            "artistIds": [
+              490983,
+              3003695,
+              3093884,
+              7340458
+            ],
+            "albumId": 29145446,
+            "albumName": "KAWASAKI",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/08/33/ac083365-5064-56f2-004d-ba0b6fc85bc8/1963622870613_cover.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 6,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/08/33/ac083365-5064-56f2-004d-ba0b6fc85bc8/1963622870613_cover.jpg/768x768bb.jpg"
           },
           {
             "id": 353256800,
@@ -1611,6 +1533,89 @@
             "appleMusicId": null,
             "streams": 6,
             "image": "https://i.scdn.co/image/ab67616d0000b273cb98f69e53e890fd816e81f2"
+          },
+          {
+            "id": 367032624,
+            "name": "Hootie Frutti (feat. Mc Gw & Clementaum) [PEDRO SAMPAIO Remix]",
+            "artists": [
+              {
+                "id": 244483,
+                "name": "PEDRO SAMPAIO"
+              },
+              {
+                "id": 16047769,
+                "name": "KATSEYE"
+              }
+            ],
+            "artistIds": [
+              244483,
+              16047769
+            ],
+            "albumId": 69929420,
+            "albumName": "Hootie Frutti (feat. Mc Gw & Clementaum) [PEDRO SAMPAIO Remix] - Single",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c8/b1/3bc8b136-3f80-6cdf-af32-4081eef79aa4/ticket.wacidjhy.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "6817496558",
+            "streams": 6,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c8/b1/3bc8b136-3f80-6cdf-af32-4081eef79aa4/ticket.wacidjhy.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 370681335,
+            "name": "Picolé",
+            "artists": [
+              {
+                "id": 20028,
+                "name": "DENNIS"
+              },
+              {
+                "id": 78065,
+                "name": "Luísa Sonza"
+              },
+              {
+                "id": 355245,
+                "name": "Melody"
+              }
+            ],
+            "artistIds": [
+              20028,
+              78065,
+              355245
+            ],
+            "albumId": 71269300,
+            "albumName": "Picolé",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273e4e170572d2c61433e71af0c",
+            "spotifyId": null,
+            "appleMusicId": "6841244097",
+            "streams": 6,
+            "image": "https://i.scdn.co/image/ab67616d0000b273e4e170572d2c61433e71af0c"
+          },
+          {
+            "id": 1415189,
+            "name": "Se Joga",
+            "artists": [
+              {
+                "id": 20257,
+                "name": "Strike"
+              },
+              {
+                "id": 125425,
+                "name": "Projota"
+              }
+            ],
+            "artistIds": [
+              20257,
+              125425
+            ],
+            "albumId": 144361,
+            "albumName": "Nova Aurora",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/a5/dc/b6a5dc02-80bf-1f9f-7be9-69fae2bb63cf/0.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1451737304",
+            "streams": 5,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/a5/dc/b6a5dc02-80bf-1f9f-7be9-69fae2bb63cf/0.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -1663,14 +1668,6 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/de/8d/e5de8d52-cdf3-2b40-f4b4-b8155c843491/13UMGIM90079.rgb.jpg/768x768bb.jpg"
           },
           {
-            "id": 65608316,
-            "name": "SEQUÊNCIAS #1",
-            "artist": "PEDRO SAMPAIO",
-            "artistId": 244483,
-            "streams": 16,
-            "image": "https://i.scdn.co/image/ab67616d0000b273cb98f69e53e890fd816e81f2"
-          },
-          {
             "id": 68821674,
             "name": "PRIMA",
             "artist": "ADÉLA",
@@ -1679,12 +1676,12 @@
             "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c"
           },
           {
-            "id": 66120043,
-            "name": "BRUTAL PARAÍSO",
-            "artist": "Luísa Sonza",
-            "artistId": 78065,
-            "streams": 13,
-            "image": "https://i.scdn.co/image/ab67616d0000b2734dca59a1152a445d95d6b0b3"
+            "id": 65608316,
+            "name": "SEQUÊNCIAS #1",
+            "artist": "PEDRO SAMPAIO",
+            "artistId": 244483,
+            "streams": 15,
+            "image": "https://i.scdn.co/image/ab67616d0000b273cb98f69e53e890fd816e81f2"
           },
           {
             "id": 442476,
@@ -1711,14 +1708,6 @@
             "image": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7"
           },
           {
-            "id": 1561643,
-            "name": "One More Light",
-            "artist": "Linkin Park",
-            "artistId": 34844,
-            "streams": 11,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/e8/8b/2ae88b81-d0bf-7db0-06a9-f15c6efc7fc2/093624911241.jpg/768x768bb.jpg"
-          },
-          {
             "id": 71555565,
             "name": "GIRLJUNK MIXTAPE",
             "artist": "Doja Cat",
@@ -1727,11 +1716,27 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/768x768bb.jpg"
           },
           {
+            "id": 1561643,
+            "name": "One More Light",
+            "artist": "Linkin Park",
+            "artistId": 34844,
+            "streams": 10,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/e8/8b/2ae88b81-d0bf-7db0-06a9-f15c6efc7fc2/093624911241.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 66120043,
+            "name": "BRUTAL PARAÍSO",
+            "artist": "Luísa Sonza",
+            "artistId": 78065,
+            "streams": 10,
+            "image": "https://i.scdn.co/image/ab67616d0000b2734dca59a1152a445d95d6b0b3"
+          },
+          {
             "id": 28633233,
             "name": "ASTRO",
             "artist": "PEDRO SAMPAIO",
             "artistId": 244483,
-            "streams": 8,
+            "streams": 7,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/e6/02/f2e6023d-d0dd-8006-d7d7-cddf753bc49f/5021732449290.jpg/768x768bb.jpg"
           }
         ],
@@ -1761,30 +1766,30 @@
             "name": "Anitta",
             "image": "https://i.scdn.co/image/ab67616100005174c971a5b58d274b9ae7c467af"
           },
-          "106628": {
-            "id": 106628,
-            "name": "Mc Gw",
-            "image": "https://i.scdn.co/image/ab67616100005174a5c9a915be3bb408e03aa855"
-          },
           "117697": {
             "id": 117697,
             "name": "Slayyyter",
             "image": "https://i.scdn.co/image/ab67616100005174d475efee7c254f7e77a2d306"
+          },
+          "106628": {
+            "id": 106628,
+            "name": "Mc Gw",
+            "image": "https://i.scdn.co/image/ab67616100005174a5c9a915be3bb408e03aa855"
           },
           "93881": {
             "id": 93881,
             "name": "Doja Cat",
             "image": "https://i.scdn.co/image/ab676161000051748a0644455ebfa7d3976f5101"
           },
-          "20028": {
-            "id": 20028,
-            "name": "DENNIS",
-            "image": "https://i.scdn.co/image/ab676161000051747d9a79e17b704c3fe5925f21"
-          },
           "302593": {
             "id": 302593,
             "name": "Charlie Brown Jr.",
             "image": "https://i.scdn.co/image/ab6761610000517467bc48f32d1cc16497865361"
+          },
+          "20028": {
+            "id": 20028,
+            "name": "DENNIS",
+            "image": "https://i.scdn.co/image/ab676161000051747d9a79e17b704c3fe5925f21"
           },
           "16610644": {
             "id": 16610644,
@@ -1806,10 +1811,10 @@
             "name": "Zara Larsson",
             "image": "https://i.scdn.co/image/ab67616100005174cbfb8295e334da7f2c8b4bff"
           },
-          "4581469": {
-            "id": 4581469,
-            "name": "Clementaum",
-            "image": "https://i.scdn.co/image/ab6761610000517479e6c010ce5b4861c81bffaf"
+          "20263": {
+            "id": 20263,
+            "name": "NX Zero",
+            "image": "https://i.scdn.co/image/ab6761610000517426af884ba5e1ccc77d1a4ba4"
           },
           "1437870": {
             "id": 1437870,
@@ -1822,6 +1827,10 @@
           "3231142": {
             "id": 3231142,
             "name": "Gordinho Bolado"
+          },
+          "4693126": {
+            "id": 4693126,
+            "name": "FLO"
           },
           "236662": {
             "id": 236662,
@@ -1847,25 +1856,25 @@
             "id": 7340458,
             "name": "CARLO"
           },
-          "4693126": {
-            "id": 4693126,
-            "name": "FLO"
+          "2134858": {
+            "id": 2134858,
+            "name": "Irmãs de Pau"
+          },
+          "4581469": {
+            "id": 4581469,
+            "name": "Clementaum"
+          },
+          "28590563": {
+            "id": 28590563,
+            "name": "Tasha Kaiala"
           },
           "16047769": {
             "id": 16047769,
             "name": "KATSEYE"
           },
-          "2513": {
-            "id": 2513,
-            "name": "Marshmello"
-          },
-          "2134858": {
-            "id": 2134858,
-            "name": "Irmãs de Pau"
-          },
-          "28590563": {
-            "id": 28590563,
-            "name": "Tasha Kaiala"
+          "125425": {
+            "id": 125425,
+            "name": "Projota"
           }
         },
         "albumsIndex": {
@@ -1911,13 +1920,6 @@
             "artistName": "Charlie Brown Jr.",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/de/8d/e5de8d52-cdf3-2b40-f4b4-b8155c843491/13UMGIM90079.rgb.jpg/768x768bb.jpg"
           },
-          "65608316": {
-            "id": 65608316,
-            "name": "SEQUÊNCIAS #1",
-            "artistId": 244483,
-            "artistName": "PEDRO SAMPAIO",
-            "image": "https://i.scdn.co/image/ab67616d0000b273cb98f69e53e890fd816e81f2"
-          },
           "68821674": {
             "id": 68821674,
             "name": "PRIMA",
@@ -1925,12 +1927,12 @@
             "artistName": "ADÉLA",
             "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c"
           },
-          "66120043": {
-            "id": 66120043,
-            "name": "BRUTAL PARAÍSO",
-            "artistId": 78065,
-            "artistName": "Luísa Sonza",
-            "image": "https://i.scdn.co/image/ab67616d0000b2734dca59a1152a445d95d6b0b3"
+          "65608316": {
+            "id": 65608316,
+            "name": "SEQUÊNCIAS #1",
+            "artistId": 244483,
+            "artistName": "PEDRO SAMPAIO",
+            "image": "https://i.scdn.co/image/ab67616d0000b273cb98f69e53e890fd816e81f2"
           },
           "442476": {
             "id": 442476,
@@ -1953,6 +1955,13 @@
             "artistName": "Anitta",
             "image": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7"
           },
+          "71555565": {
+            "id": 71555565,
+            "name": "GIRLJUNK MIXTAPE",
+            "artistId": 93881,
+            "artistName": "Doja Cat",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/768x768bb.jpg"
+          },
           "1561643": {
             "id": 1561643,
             "name": "One More Light",
@@ -1960,12 +1969,12 @@
             "artistName": "Linkin Park",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/e8/8b/2ae88b81-d0bf-7db0-06a9-f15c6efc7fc2/093624911241.jpg/768x768bb.jpg"
           },
-          "71555565": {
-            "id": 71555565,
-            "name": "GIRLJUNK MIXTAPE",
-            "artistId": 93881,
-            "artistName": "Doja Cat",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/768x768bb.jpg"
+          "66120043": {
+            "id": 66120043,
+            "name": "BRUTAL PARAÍSO",
+            "artistId": 78065,
+            "artistName": "Luísa Sonza",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734dca59a1152a445d95d6b0b3"
           },
           "28633233": {
             "id": 28633233,
@@ -1986,17 +1995,17 @@
             "image": "https://i.scdn.co/image/ab67616d0000b273da128239d910be0fde78c64e",
             "artistId": 244483
           },
-          "29145446": {
-            "id": 29145446,
-            "name": "KAWASAKI",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/08/33/ac083365-5064-56f2-004d-ba0b6fc85bc8/1963622870613_cover.jpg/768x768bb.jpg",
-            "artistId": 490983
-          },
           "65281266": {
             "id": 65281266,
             "name": "Leak It",
             "image": "https://i.scdn.co/image/ab67616d0000b273ca22a8f600a5e981d0161d8f",
             "artistId": 4693126
+          },
+          "29145446": {
+            "id": 29145446,
+            "name": "KAWASAKI",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/08/33/ac083365-5064-56f2-004d-ba0b6fc85bc8/1963622870613_cover.jpg/768x768bb.jpg",
+            "artistId": 490983
           },
           "69929420": {
             "id": 69929420,
@@ -2004,16 +2013,10 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c8/b1/3bc8b136-3f80-6cdf-af32-4081eef79aa4/ticket.wacidjhy.jpg/768x768bb.jpg",
             "artistId": 244483
           },
-          "17265790": {
-            "id": 17265790,
-            "name": "Sugar Papi",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/f0/39/94f03976-2951-7510-cc18-1f9796c90d7e/196871525596.jpg/768x768bb.jpg",
-            "artistId": 2513
-          },
-          "50179099": {
-            "id": 50179099,
-            "name": "MOTINHA 2.0 (Mete Marcha)",
-            "image": "https://i.scdn.co/image/ab67616d0000b2731c390053af32c7866db2ca1c",
+          "71269300": {
+            "id": 71269300,
+            "name": "Picolé",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e4e170572d2c61433e71af0c",
             "artistId": 20028
           }
         }
@@ -2095,15 +2098,9 @@
           },
           {
             "name": "Tinashe",
-            "streams": 11,
+            "streams": 13,
             "id": 40581,
             "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
-          },
-          {
-            "name": "Brandy",
-            "streams": 6,
-            "id": 16211,
-            "image": "https://i.scdn.co/image/ab6761610000517480f1892455aa69437185ab0d"
           },
           {
             "name": "Lady Gaga",
@@ -2118,22 +2115,28 @@
             "image": "https://i.scdn.co/image/ab67616100005174ed2208b41d49ebd24687985b"
           },
           {
+            "name": "Brandy",
+            "streams": 5,
+            "id": 16211,
+            "image": "https://i.scdn.co/image/ab6761610000517480f1892455aa69437185ab0d"
+          },
+          {
             "name": "Mariah Carey",
             "streams": 6,
             "id": 16210,
             "image": "https://i.scdn.co/image/ab6761610000517421453384a10b1f8e18877f63"
           },
           {
+            "name": "TLC",
+            "streams": 5,
+            "id": 20044,
+            "image": "https://i.scdn.co/image/ab6761610000517426f367a12bb6de3ca17d6c1d"
+          },
+          {
             "name": "Aaliyah",
             "streams": 4,
             "id": 31842,
             "image": "https://i.scdn.co/image/ab67616100005174d2493cea701d45401cc79ffd"
-          },
-          {
-            "name": "TLC",
-            "streams": 4,
-            "id": 20044,
-            "image": "https://i.scdn.co/image/ab6761610000517426f367a12bb6de3ca17d6c1d"
           },
           {
             "name": "Rihanna",
@@ -2148,16 +2151,16 @@
             "image": "https://i.scdn.co/image/ab6761610000517468412f2d0177a9ebc265ff58"
           },
           {
+            "name": "Britney Spears",
+            "streams": 4,
+            "id": 39,
+            "image": "https://i.scdn.co/image/ab67616100005174a82576e3d9f02b310e15a262"
+          },
+          {
             "name": "Daryl Hall & John Oates",
             "streams": 3,
             "id": 15555,
             "image": "https://i.scdn.co/image/ab67616100005174ae81417d966e209b735b1160"
-          },
-          {
-            "name": "Britney Spears",
-            "streams": 3,
-            "id": 39,
-            "image": "https://i.scdn.co/image/ab67616100005174a82576e3d9f02b310e15a262"
           },
           {
             "name": "Kylie Minogue",
@@ -2172,10 +2175,10 @@
             "image": "https://i.scdn.co/image/ab67616100005174b2fc60388e7581b878a2a4a8"
           },
           {
-            "name": "Monica",
-            "streams": 2,
-            "id": 32290,
-            "image": "https://i.scdn.co/image/ab67616100005174e511dad92fbc2626144a02a2"
+            "name": "The Weeknd",
+            "streams": 3,
+            "id": 11615,
+            "image": "https://i.scdn.co/image/ab67616100005174c1719ac9e6a75c1c25835018"
           }
         ],
         "tracks": [
@@ -2197,7 +2200,7 @@
             "albumImage": "https://i.scdn.co/image/ab67616d0000b273487a92b055075f18d43868b3",
             "spotifyId": null,
             "appleMusicId": null,
-            "streams": 4,
+            "streams": 6,
             "image": "https://i.scdn.co/image/ab67616d0000b273487a92b055075f18d43868b3"
           },
           {
@@ -2246,6 +2249,27 @@
             "appleMusicId": "20913090",
             "streams": 2,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 174525,
+            "name": "Waterfalls",
+            "artists": [
+              {
+                "id": 20044,
+                "name": "TLC"
+              }
+            ],
+            "artistIds": [
+              20044
+            ],
+            "albumId": 18134363,
+            "albumName": "Waterfalls (Official HD Video)",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7d1ee7886e70d43b33d761ef3",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 2,
+            "image": "https://i.scdn.co/image/ab6742d3000053b7d1ee7886e70d43b33d761ef3"
           },
           {
             "id": 826333,
@@ -2335,6 +2359,27 @@
             "appleMusicId": "6789739158",
             "streams": 3,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/26/5a/33265a39-a36e-9455-716c-0e63a9173b29/075679570758.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 25656594,
+            "name": "Is There Someone Else?",
+            "artists": [
+              {
+                "id": 11615,
+                "name": "The Weeknd"
+              }
+            ],
+            "artistIds": [
+              11615
+            ],
+            "albumId": 4452536,
+            "albumName": "Dawn FM",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 2,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg"
           },
           {
             "id": 529747,
@@ -2461,51 +2506,17 @@
             "appleMusicId": "1792667184",
             "streams": 2,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/84/91/e28491e5-be96-fab8-7968-b3e972a1a5da/25UMGIM07433.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 1388,
-            "name": "Bad Romance",
-            "artists": [
-              {
-                "id": 362,
-                "name": "Lady Gaga"
-              }
-            ],
-            "artistIds": [
-              362
-            ],
-            "albumId": 1665452,
-            "albumName": "Bad Romance",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4a/f1/23/4af123aa-c30e-db5d-c095-1c140fd37550/09UMGIM39393.rgb.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4a/f1/23/4af123aa-c30e-db5d-c095-1c140fd37550/09UMGIM39393.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 6703938,
-            "name": "Human Nature",
-            "artists": [
-              {
-                "id": 15911,
-                "name": "Madonna"
-              }
-            ],
-            "artistIds": [
-              15911
-            ],
-            "albumId": 936982,
-            "albumName": "Bedtime Stories",
-            "albumArtist": null,
-            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/ea/4d/2eea4d57-8c5b-8961-1541-40c3adf571b8/dj.ckcxloql.jpg/768x768bb.jpg",
-            "spotifyId": null,
-            "appleMusicId": "80814985",
-            "streams": 1,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/ea/4d/2eea4d57-8c5b-8961-1541-40c3adf571b8/dj.ckcxloql.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
+          {
+            "id": 68703713,
+            "name": "Popstar (Bonus Edition)",
+            "artist": "Tinashe",
+            "artistId": 40581,
+            "streams": 13,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/a9/3e/3ca93e2b-84c8-deb4-f246-8f300790f4a5/075679559692.jpg/768x768bb.jpg"
+          },
           {
             "id": 1224266,
             "name": "Nossa História (Ao Vivo)",
@@ -2513,14 +2524,6 @@
             "artistId": 244554,
             "streams": 9,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/9c/e9/889ce98c-9481-bce8-1cc6-dd6ee9df4d36/20UMGIM58313.rgb.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 68703713,
-            "name": "Popstar (Bonus Edition)",
-            "artist": "Tinashe",
-            "artistId": 40581,
-            "streams": 11,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/a9/3e/3ca93e2b-84c8-deb4-f246-8f300790f4a5/075679559692.jpg/768x768bb.jpg"
           },
           {
             "id": 2178122,
@@ -2543,8 +2546,16 @@
             "name": "Never Say Never",
             "artist": "Brandy",
             "artistId": 16211,
-            "streams": 4,
+            "streams": 3,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 2110206,
+            "name": "Crazysexycool",
+            "artist": "TLC",
+            "artistId": 20044,
+            "streams": 3,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/768x768bb.jpg"
           },
           {
             "id": 56502858,
@@ -2603,14 +2614,6 @@
             "image": "https://i.scdn.co/image/ab67616d0000b273b9df9190f3cd24553fc8175b"
           },
           {
-            "id": 2110206,
-            "name": "Crazysexycool",
-            "artist": "TLC",
-            "artistId": 20044,
-            "streams": 2,
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/768x768bb.jpg"
-          },
-          {
             "id": 66419101,
             "name": "CONFESSIONS II",
             "artist": "Madonna",
@@ -2638,11 +2641,6 @@
             "name": "Tinashe",
             "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
           },
-          "16211": {
-            "id": 16211,
-            "name": "Brandy",
-            "image": "https://i.scdn.co/image/ab6761610000517480f1892455aa69437185ab0d"
-          },
           "362": {
             "id": 362,
             "name": "Lady Gaga",
@@ -2653,20 +2651,25 @@
             "name": "Madonna",
             "image": "https://i.scdn.co/image/ab67616100005174ed2208b41d49ebd24687985b"
           },
+          "16211": {
+            "id": 16211,
+            "name": "Brandy",
+            "image": "https://i.scdn.co/image/ab6761610000517480f1892455aa69437185ab0d"
+          },
           "16210": {
             "id": 16210,
             "name": "Mariah Carey",
             "image": "https://i.scdn.co/image/ab6761610000517421453384a10b1f8e18877f63"
           },
-          "31842": {
-            "id": 31842,
-            "name": "Aaliyah",
-            "image": "https://i.scdn.co/image/ab67616100005174d2493cea701d45401cc79ffd"
-          },
           "20044": {
             "id": 20044,
             "name": "TLC",
             "image": "https://i.scdn.co/image/ab6761610000517426f367a12bb6de3ca17d6c1d"
+          },
+          "31842": {
+            "id": 31842,
+            "name": "Aaliyah",
+            "image": "https://i.scdn.co/image/ab67616100005174d2493cea701d45401cc79ffd"
           },
           "18521": {
             "id": 18521,
@@ -2678,15 +2681,15 @@
             "name": "Ariana Grande",
             "image": "https://i.scdn.co/image/ab6761610000517468412f2d0177a9ebc265ff58"
           },
-          "15555": {
-            "id": 15555,
-            "name": "Daryl Hall & John Oates",
-            "image": "https://i.scdn.co/image/ab67616100005174ae81417d966e209b735b1160"
-          },
           "39": {
             "id": 39,
             "name": "Britney Spears",
             "image": "https://i.scdn.co/image/ab67616100005174a82576e3d9f02b310e15a262"
+          },
+          "15555": {
+            "id": 15555,
+            "name": "Daryl Hall & John Oates",
+            "image": "https://i.scdn.co/image/ab67616100005174ae81417d966e209b735b1160"
           },
           "782": {
             "id": 782,
@@ -2698,10 +2701,14 @@
             "name": "Katy Perry",
             "image": "https://i.scdn.co/image/ab67616100005174b2fc60388e7581b878a2a4a8"
           },
+          "11615": {
+            "id": 11615,
+            "name": "The Weeknd",
+            "image": "https://i.scdn.co/image/ab67616100005174c1719ac9e6a75c1c25835018"
+          },
           "32290": {
             "id": 32290,
-            "name": "Monica",
-            "image": "https://i.scdn.co/image/ab67616100005174e511dad92fbc2626144a02a2"
+            "name": "Monica"
           },
           "18821": {
             "id": 18821,
@@ -2717,19 +2724,19 @@
           }
         },
         "albumsIndex": {
-          "1224266": {
-            "id": 1224266,
-            "name": "Nossa História (Ao Vivo)",
-            "artistId": 244554,
-            "artistName": "Sandy e Junior",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/9c/e9/889ce98c-9481-bce8-1cc6-dd6ee9df4d36/20UMGIM58313.rgb.jpg/768x768bb.jpg"
-          },
           "68703713": {
             "id": 68703713,
             "name": "Popstar (Bonus Edition)",
             "artistId": 40581,
             "artistName": "Tinashe",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/a9/3e/3ca93e2b-84c8-deb4-f246-8f300790f4a5/075679559692.jpg/768x768bb.jpg"
+          },
+          "1224266": {
+            "id": 1224266,
+            "name": "Nossa História (Ao Vivo)",
+            "artistId": 244554,
+            "artistName": "Sandy e Junior",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/9c/e9/889ce98c-9481-bce8-1cc6-dd6ee9df4d36/20UMGIM58313.rgb.jpg/768x768bb.jpg"
           },
           "2178122": {
             "id": 2178122,
@@ -2751,6 +2758,13 @@
             "artistId": 16211,
             "artistName": "Brandy",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/768x768bb.jpg"
+          },
+          "2110206": {
+            "id": 2110206,
+            "name": "Crazysexycool",
+            "artistId": 20044,
+            "artistName": "TLC",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/768x768bb.jpg"
           },
           "56502858": {
             "id": 56502858,
@@ -2801,13 +2815,6 @@
             "artistName": "Sandy e Junior",
             "image": "https://i.scdn.co/image/ab67616d0000b273b9df9190f3cd24553fc8175b"
           },
-          "2110206": {
-            "id": 2110206,
-            "name": "Crazysexycool",
-            "artistId": 20044,
-            "artistName": "TLC",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/768x768bb.jpg"
-          },
           "66419101": {
             "id": 66419101,
             "name": "CONFESSIONS II",
@@ -2834,6 +2841,12 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7c8c63e27fa9d8a5b4f086d16",
             "artistId": 16211
           },
+          "18134363": {
+            "id": 18134363,
+            "name": "Waterfalls (Official HD Video)",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7d1ee7886e70d43b33d761ef3",
+            "artistId": 20044
+          },
           "83430": {
             "id": 83430,
             "name": "Rated R (International Explicit Nokia Exclusive Version)",
@@ -2845,6 +2858,12 @@
             "name": "...Baby One More Time (Official HD Video)",
             "image": "https://i.scdn.co/image/ab6742d3000053b72c8deee043172553f6f2bca9",
             "artistId": 39
+          },
+          "4452536": {
+            "id": 4452536,
+            "name": "Dawn FM",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg",
+            "artistId": 11615
           },
           "218331": {
             "id": 218331,
@@ -2869,23 +2888,17 @@
             "name": "MAYHEM",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/84/91/e28491e5-be96-fab8-7968-b3e972a1a5da/25UMGIM07433.rgb.jpg/768x768bb.jpg",
             "artistId": 362
-          },
-          "1665452": {
-            "id": 1665452,
-            "name": "Bad Romance",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4a/f1/23/4af123aa-c30e-db5d-c095-1c140fd37550/09UMGIM39393.rgb.jpg/768x768bb.jpg",
-            "artistId": 362
-          },
-          "936982": {
-            "id": 936982,
-            "name": "Bedtime Stories",
-            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/ea/4d/2eea4d57-8c5b-8961-1541-40c3adf571b8/dj.ckcxloql.jpg/768x768bb.jpg",
-            "artistId": 15911
           }
         }
       },
       "month": {
         "artists": [
+          {
+            "name": "Tinashe",
+            "streams": 6,
+            "id": 40581,
+            "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
+          },
           {
             "name": "Brandy",
             "streams": 3,
@@ -2893,10 +2906,10 @@
             "image": "https://i.scdn.co/image/ab6761610000517480f1892455aa69437185ab0d"
           },
           {
-            "name": "Tinashe",
-            "streams": 4,
-            "id": 40581,
-            "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
+            "name": "Anitta",
+            "streams": 2,
+            "id": 28101392,
+            "image": "https://i.scdn.co/image/ab67616100005174c971a5b58d274b9ae7c467af"
           },
           {
             "name": "Monica",
@@ -2905,19 +2918,94 @@
             "image": "https://i.scdn.co/image/ab67616100005174e511dad92fbc2626144a02a2"
           },
           {
+            "name": "TLC",
+            "streams": 1,
+            "id": 20044,
+            "image": "https://i.scdn.co/image/ab6761610000517426f367a12bb6de3ca17d6c1d"
+          },
+          {
             "name": "Aaliyah",
             "streams": 1,
             "id": 31842,
             "image": "https://i.scdn.co/image/ab67616100005174d2493cea701d45401cc79ffd"
           },
           {
+            "name": "Shakira",
+            "streams": 1,
+            "id": 2452,
+            "image": "https://i.scdn.co/image/ab6761610000517417f15f351cba70561ad8bcac"
+          },
+          {
+            "name": "Maluma",
+            "streams": 1,
+            "id": 44870,
+            "image": "https://i.scdn.co/image/ab676161000051741b0d196ca84f4a0d076b4570"
+          },
+          {
+            "name": "Clean Bandit",
+            "streams": 1,
+            "id": 6574,
+            "image": "https://i.scdn.co/image/ab67616100005174f995542c4f68f8ae4f05b5f6"
+          },
+          {
+            "name": "Dua Lipa",
+            "streams": 1,
+            "id": 2089,
+            "image": "https://i.scdn.co/image/ab676161000051740c68f6c95232e716f0abee8d"
+          },
+          {
+            "name": "Calvin Harris",
+            "streams": 1,
+            "id": 2409,
+            "image": "https://i.scdn.co/image/ab676161000051748ebba5e60113b48de8c11f6b"
+          },
+          {
+            "name": "Backstreet Boys",
+            "streams": 1,
+            "id": 88726,
+            "image": "https://i.scdn.co/image/ab676161000051747b3634864a78ab6bd1d77c36"
+          },
+          {
             "name": "Rihanna",
             "streams": 1,
             "id": 18521,
             "image": "https://i.scdn.co/image/ab67616100005174cb565a8e684e3be458d329ac"
+          },
+          {
+            "name": "Rouge",
+            "streams": 1,
+            "id": 23171,
+            "image": "https://i.scdn.co/image/ab676161000051745a9e179c257bff4f74654982"
+          },
+          {
+            "name": "Charlie Puth",
+            "streams": 1,
+            "id": 6587,
+            "image": "https://i.scdn.co/image/ab676161000051746721f541fb123145d4cb3ace"
           }
         ],
         "tracks": [
+          {
+            "id": 363658263,
+            "name": "I’d Rather Be Alone",
+            "artists": [
+              {
+                "id": 40581,
+                "name": "Tinashe"
+              }
+            ],
+            "artistIds": [
+              40581
+            ],
+            "albumId": 69558932,
+            "albumName": "Pillow Fight / I’d Rather Be Alone",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b273487a92b055075f18d43868b3",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 4,
+            "image": "https://i.scdn.co/image/ab67616d0000b273487a92b055075f18d43868b3"
+          },
           {
             "id": 8033461,
             "name": "Learn the Hard Way",
@@ -2938,27 +3026,6 @@
             "appleMusicId": "20913090",
             "streams": 2,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/768x768bb.jpg"
-          },
-          {
-            "id": 363658263,
-            "name": "I’d Rather Be Alone",
-            "artists": [
-              {
-                "id": 40581,
-                "name": "Tinashe"
-              }
-            ],
-            "artistIds": [
-              40581
-            ],
-            "albumId": 69558932,
-            "albumName": "Pillow Fight / I’d Rather Be Alone",
-            "albumArtist": null,
-            "albumImage": "https://i.scdn.co/image/ab67616d0000b273487a92b055075f18d43868b3",
-            "spotifyId": null,
-            "appleMusicId": null,
-            "streams": 2,
-            "image": "https://i.scdn.co/image/ab67616d0000b273487a92b055075f18d43868b3"
           },
           {
             "id": 363658271,
@@ -3008,6 +3075,27 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7c8c63e27fa9d8a5b4f086d16"
           },
           {
+            "id": 174525,
+            "name": "Waterfalls",
+            "artists": [
+              {
+                "id": 20044,
+                "name": "TLC"
+              }
+            ],
+            "artistIds": [
+              20044
+            ],
+            "albumId": 18134363,
+            "albumName": "Waterfalls (Official HD Video)",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7d1ee7886e70d43b33d761ef3",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab6742d3000053b7d1ee7886e70d43b33d761ef3"
+          },
+          {
             "id": 7870797,
             "name": "Heartbroken",
             "artists": [
@@ -3029,6 +3117,100 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/00/43/c2004382-02b0-c715-80e2-974252589883/194690589874_cover.jpg/768x768bb.jpg"
           },
           {
+            "id": 11997139,
+            "name": "Clandestino",
+            "artists": [
+              {
+                "id": 2452,
+                "name": "Shakira"
+              },
+              {
+                "id": 44870,
+                "name": "Maluma"
+              }
+            ],
+            "artistIds": [
+              2452,
+              44870
+            ],
+            "albumId": 1894425,
+            "albumName": "Clandestino",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/7c/a1/927ca1c3-fdda-de97-5e20-ca5be6b9baad/886447117767.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1394198259",
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/7c/a1/927ca1c3-fdda-de97-5e20-ca5be6b9baad/886447117767.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 103828,
+            "name": "Solo (feat. Demi Lovato)",
+            "artists": [
+              {
+                "id": 6574,
+                "name": "Clean Bandit"
+              }
+            ],
+            "artistIds": [
+              6574
+            ],
+            "albumId": 2169645,
+            "albumName": "Solo (feat. Demi Lovato)",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/9f/d5/629fd57a-c611-1c60-9a0e-248af09f4ee9/190295624286.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1380753466",
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/9f/d5/629fd57a-c611-1c60-9a0e-248af09f4ee9/190295624286.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 357217123,
+            "name": "One Kiss (with Dua Lipa)",
+            "artists": [
+              {
+                "id": 2089,
+                "name": "Dua Lipa"
+              },
+              {
+                "id": 2409,
+                "name": "Calvin Harris"
+              }
+            ],
+            "artistIds": [
+              2089,
+              2409
+            ],
+            "albumId": 2010091,
+            "albumName": "One Kiss (with Dua Lipa)",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/b5/97/c0b597ec-e3b0-3a5a-4aca-5f7e887f37d1/886447205518.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/b5/97/c0b597ec-e3b0-3a5a-4aca-5f7e887f37d1/886447205518.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 406380,
+            "name": "I Want It That Way",
+            "artists": [
+              {
+                "id": 88726,
+                "name": "Backstreet Boys"
+              }
+            ],
+            "artistIds": [
+              88726
+            ],
+            "albumId": 18461547,
+            "albumName": "I Want It That Way (Official HD Video)",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab6742d3000053b7f1fa7304e75c68394176599d",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab6742d3000053b7f1fa7304e75c68394176599d"
+          },
+          {
             "id": 286477,
             "name": "Good Girl Gone Bad",
             "artists": [
@@ -3048,6 +3230,90 @@
             "appleMusicId": null,
             "streams": 1,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6f/ab/10/6fab1076-6c3c-7346-5003-fe902066e2d5/07UMGIM07720.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 10299559,
+            "name": "Ragatanga (Asereje) - Versão Editada",
+            "artists": [
+              {
+                "id": 23171,
+                "name": "Rouge"
+              }
+            ],
+            "artistIds": [
+              23171
+            ],
+            "albumId": 1542382,
+            "albumName": "Rouge",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": "1317434305",
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 402137,
+            "name": "Attention",
+            "artists": [
+              {
+                "id": 6587,
+                "name": "Charlie Puth"
+              }
+            ],
+            "artistIds": [
+              6587
+            ],
+            "albumId": 1674188,
+            "albumName": "Attention",
+            "albumArtist": null,
+            "albumImage": "https://i.scdn.co/image/ab67616d0000b27354dc8b8e88d0022cce52c024",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab67616d0000b27354dc8b8e88d0022cce52c024"
+          },
+          {
+            "id": 11161102,
+            "name": "Indecente",
+            "artists": [
+              {
+                "id": 28101392,
+                "name": "Anitta"
+              }
+            ],
+            "artistIds": [
+              28101392
+            ],
+            "albumId": 1708586,
+            "albumName": "Indecente",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/71/8a/d9718a1e-ce19-819f-2592-4fad1078512b/190296914027.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/71/8a/d9718a1e-ce19-819f-2592-4fad1078512b/190296914027.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 25656594,
+            "name": "Is There Someone Else?",
+            "artists": [
+              {
+                "id": 11615,
+                "name": "The Weeknd"
+              }
+            ],
+            "artistIds": [
+              11615
+            ],
+            "albumId": 4452536,
+            "albumName": "Dawn FM",
+            "albumArtist": null,
+            "albumImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg",
+            "spotifyId": null,
+            "appleMusicId": null,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg"
           }
         ],
         "albums": [
@@ -3056,7 +3322,7 @@
             "name": "Popstar (Bonus Edition)",
             "artist": "Tinashe",
             "artistId": 40581,
-            "streams": 4,
+            "streams": 6,
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/a9/3e/3ca93e2b-84c8-deb4-f246-8f300790f4a5/075679559692.jpg/768x768bb.jpg"
           },
           {
@@ -3076,6 +3342,14 @@
             "image": "https://i.scdn.co/image/ab67616d0000b2731ea555a82a90edc14cc74670"
           },
           {
+            "id": 2110206,
+            "name": "Crazysexycool",
+            "artist": "TLC",
+            "artistId": 20044,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/768x768bb.jpg"
+          },
+          {
             "id": 153792,
             "name": "One In A Million",
             "artist": "Aaliyah",
@@ -3084,39 +3358,141 @@
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/00/43/c2004382-02b0-c715-80e2-974252589883/194690589874_cover.jpg/768x768bb.jpg"
           },
           {
+            "id": 110407,
+            "name": "Millennium",
+            "artist": "Backstreet Boys",
+            "artistId": 88726,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab67616d0000b2732160c02bc56f192df0f4986b"
+          },
+          {
             "id": 49396,
             "name": "Good Girl Gone Bad: Reloaded",
             "artist": "Rihanna",
             "artistId": 18521,
             "streams": 1,
             "image": "https://i.scdn.co/image/ab67616d0000b273ad4ef80be7f5e15d64ac5c25"
+          },
+          {
+            "id": 1542382,
+            "name": "Rouge",
+            "artist": "Rouge",
+            "artistId": 23171,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 28888480,
+            "name": "Heal Your Soul 戀愛音樂治癒",
+            "artist": "Various Artists",
+            "artistId": 174,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab67616d0000b273327b4e0d94cc53de749ba479"
+          },
+          {
+            "id": 4452536,
+            "name": "Dawn FM",
+            "artist": "The Weeknd",
+            "artistId": 11615,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg"
+          },
+          {
+            "id": 29016668,
+            "name": "Cafe Puls Sommer Hits 13",
+            "artist": "Various Artists",
+            "artistId": 174,
+            "streams": 1,
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee26a1f95569fe299e09d377"
+          },
+          {
+            "id": 24736,
+            "name": "CNCO",
+            "artist": "CNCO",
+            "artistId": 93795,
+            "streams": 1,
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/3c/b8/4f3cb84f-e8fc-25b7-e6e2-c0ebd313ef9e/886447006481.jpg/768x768bb.jpg"
           }
         ],
         "artistsIndex": {
+          "40581": {
+            "id": 40581,
+            "name": "Tinashe",
+            "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
+          },
           "16211": {
             "id": 16211,
             "name": "Brandy",
             "image": "https://i.scdn.co/image/ab6761610000517480f1892455aa69437185ab0d"
           },
-          "40581": {
-            "id": 40581,
-            "name": "Tinashe",
-            "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7"
+          "28101392": {
+            "id": 28101392,
+            "name": "Anitta",
+            "image": "https://i.scdn.co/image/ab67616100005174c971a5b58d274b9ae7c467af"
           },
           "32290": {
             "id": 32290,
             "name": "Monica",
             "image": "https://i.scdn.co/image/ab67616100005174e511dad92fbc2626144a02a2"
           },
+          "20044": {
+            "id": 20044,
+            "name": "TLC",
+            "image": "https://i.scdn.co/image/ab6761610000517426f367a12bb6de3ca17d6c1d"
+          },
           "31842": {
             "id": 31842,
             "name": "Aaliyah",
             "image": "https://i.scdn.co/image/ab67616100005174d2493cea701d45401cc79ffd"
           },
+          "2452": {
+            "id": 2452,
+            "name": "Shakira",
+            "image": "https://i.scdn.co/image/ab6761610000517417f15f351cba70561ad8bcac"
+          },
+          "44870": {
+            "id": 44870,
+            "name": "Maluma",
+            "image": "https://i.scdn.co/image/ab676161000051741b0d196ca84f4a0d076b4570"
+          },
+          "6574": {
+            "id": 6574,
+            "name": "Clean Bandit",
+            "image": "https://i.scdn.co/image/ab67616100005174f995542c4f68f8ae4f05b5f6"
+          },
+          "2089": {
+            "id": 2089,
+            "name": "Dua Lipa",
+            "image": "https://i.scdn.co/image/ab676161000051740c68f6c95232e716f0abee8d"
+          },
+          "2409": {
+            "id": 2409,
+            "name": "Calvin Harris",
+            "image": "https://i.scdn.co/image/ab676161000051748ebba5e60113b48de8c11f6b"
+          },
+          "88726": {
+            "id": 88726,
+            "name": "Backstreet Boys",
+            "image": "https://i.scdn.co/image/ab676161000051747b3634864a78ab6bd1d77c36"
+          },
           "18521": {
             "id": 18521,
             "name": "Rihanna",
             "image": "https://i.scdn.co/image/ab67616100005174cb565a8e684e3be458d329ac"
+          },
+          "23171": {
+            "id": 23171,
+            "name": "Rouge",
+            "image": "https://i.scdn.co/image/ab676161000051745a9e179c257bff4f74654982"
+          },
+          "6587": {
+            "id": 6587,
+            "name": "Charlie Puth",
+            "image": "https://i.scdn.co/image/ab676161000051746721f541fb123145d4cb3ace"
+          },
+          "11615": {
+            "id": 11615,
+            "name": "The Weeknd"
           }
         },
         "albumsIndex": {
@@ -3141,6 +3517,13 @@
             "artistName": "Various Artists",
             "image": "https://i.scdn.co/image/ab67616d0000b2731ea555a82a90edc14cc74670"
           },
+          "2110206": {
+            "id": 2110206,
+            "name": "Crazysexycool",
+            "artistId": 20044,
+            "artistName": "TLC",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/768x768bb.jpg"
+          },
           "153792": {
             "id": 153792,
             "name": "One In A Million",
@@ -3148,12 +3531,54 @@
             "artistName": "Aaliyah",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/00/43/c2004382-02b0-c715-80e2-974252589883/194690589874_cover.jpg/768x768bb.jpg"
           },
+          "110407": {
+            "id": 110407,
+            "name": "Millennium",
+            "artistId": 88726,
+            "artistName": "Backstreet Boys",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732160c02bc56f192df0f4986b"
+          },
           "49396": {
             "id": 49396,
             "name": "Good Girl Gone Bad: Reloaded",
             "artistId": 18521,
             "artistName": "Rihanna",
             "image": "https://i.scdn.co/image/ab67616d0000b273ad4ef80be7f5e15d64ac5c25"
+          },
+          "1542382": {
+            "id": 1542382,
+            "name": "Rouge",
+            "artistId": 23171,
+            "artistName": "Rouge",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/768x768bb.jpg"
+          },
+          "28888480": {
+            "id": 28888480,
+            "name": "Heal Your Soul 戀愛音樂治癒",
+            "artistId": 174,
+            "artistName": "Various Artists",
+            "image": "https://i.scdn.co/image/ab67616d0000b273327b4e0d94cc53de749ba479"
+          },
+          "4452536": {
+            "id": 4452536,
+            "name": "Dawn FM",
+            "artistId": 11615,
+            "artistName": "The Weeknd",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/768x768bb.jpg"
+          },
+          "29016668": {
+            "id": 29016668,
+            "name": "Cafe Puls Sommer Hits 13",
+            "artistId": 174,
+            "artistName": "Various Artists",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee26a1f95569fe299e09d377"
+          },
+          "24736": {
+            "id": 24736,
+            "name": "CNCO",
+            "artistId": 93795,
+            "artistName": "CNCO",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/3c/b8/4f3cb84f-e8fc-25b7-e6e2-c0ebd313ef9e/886447006481.jpg/768x768bb.jpg"
           },
           "69558932": {
             "id": 69558932,
@@ -3167,11 +3592,53 @@
             "image": "https://i.scdn.co/image/ab6742d3000053b7c8c63e27fa9d8a5b4f086d16",
             "artistId": 16211
           },
+          "18134363": {
+            "id": 18134363,
+            "name": "Waterfalls (Official HD Video)",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7d1ee7886e70d43b33d761ef3",
+            "artistId": 20044
+          },
+          "1894425": {
+            "id": 1894425,
+            "name": "Clandestino",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/7c/a1/927ca1c3-fdda-de97-5e20-ca5be6b9baad/886447117767.jpg/768x768bb.jpg",
+            "artistId": 2452
+          },
+          "2169645": {
+            "id": 2169645,
+            "name": "Solo (feat. Demi Lovato)",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/9f/d5/629fd57a-c611-1c60-9a0e-248af09f4ee9/190295624286.jpg/768x768bb.jpg",
+            "artistId": 6574
+          },
+          "2010091": {
+            "id": 2010091,
+            "name": "One Kiss (with Dua Lipa)",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/b5/97/c0b597ec-e3b0-3a5a-4aca-5f7e887f37d1/886447205518.jpg/768x768bb.jpg",
+            "artistId": 2089
+          },
+          "18461547": {
+            "id": 18461547,
+            "name": "I Want It That Way (Official HD Video)",
+            "image": "https://i.scdn.co/image/ab6742d3000053b7f1fa7304e75c68394176599d",
+            "artistId": 88726
+          },
           "9103431": {
             "id": 9103431,
             "name": "Good Girl Gone Bad",
             "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6f/ab/10/6fab1076-6c3c-7346-5003-fe902066e2d5/07UMGIM07720.rgb.jpg/768x768bb.jpg",
             "artistId": 18521
+          },
+          "1674188": {
+            "id": 1674188,
+            "name": "Attention",
+            "image": "https://i.scdn.co/image/ab67616d0000b27354dc8b8e88d0022cce52c024",
+            "artistId": 6587
+          },
+          "1708586": {
+            "id": 1708586,
+            "name": "Indecente",
+            "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/71/8a/d9718a1e-ce19-819f-2592-4fad1078512b/190296914027.jpg/768x768bb.jpg",
+            "artistId": 28101392
           }
         }
       }
@@ -3181,15 +3648,15 @@
     "week": [
       {
         "name": "benny",
-        "streams": 516
+        "streams": 496
       },
       {
         "name": "gab",
-        "streams": 363
+        "streams": 368
       },
       {
         "name": "peter",
-        "streams": 165
+        "streams": 177
       },
       {
         "name": "leo",
@@ -3203,11 +3670,11 @@
     "month": [
       {
         "name": "peter",
-        "streams": 9
+        "streams": 23
       },
       {
         "name": "gab",
-        "streams": 7
+        "streams": 13
       },
       {
         "name": "benny",
@@ -3242,18 +3709,18 @@
     },
     "gab": {
       "week": {
-        "streams": 363,
-        "durationMs": 71297284,
-        "minutes": 1188,
+        "streams": 368,
+        "durationMs": 71960850,
+        "minutes": 1199,
         "hours": 19,
-        "avgPerDay": 51.9
+        "avgPerDay": 52.6
       },
       "month": {
-        "streams": 7,
-        "durationMs": 1353070,
-        "minutes": 22,
+        "streams": 13,
+        "durationMs": 2506126,
+        "minutes": 41,
         "hours": 0,
-        "avgPerDay": 7.0
+        "avgPerDay": 6.5
       }
     },
     "savio": {
@@ -3274,42 +3741,42 @@
     },
     "benny": {
       "week": {
-        "streams": 516,
-        "durationMs": 96525217,
-        "minutes": 1608,
-        "hours": 26,
-        "avgPerDay": 73.7
+        "streams": 496,
+        "durationMs": 93017572,
+        "minutes": 1550,
+        "hours": 25,
+        "avgPerDay": 70.9
       },
       "month": {
         "streams": 1,
         "durationMs": 238505,
         "minutes": 3,
         "hours": 0,
-        "avgPerDay": 1.0
+        "avgPerDay": 0.5
       }
     },
     "peter": {
       "week": {
-        "streams": 165,
-        "durationMs": 36026728,
-        "minutes": 600,
+        "streams": 177,
+        "durationMs": 38444586,
+        "minutes": 640,
         "hours": 10,
-        "avgPerDay": 23.6
+        "avgPerDay": 25.3
       },
       "month": {
-        "streams": 9,
-        "durationMs": 2072685,
-        "minutes": 34,
-        "hours": 0,
-        "avgPerDay": 9.0
+        "streams": 23,
+        "durationMs": 4976760,
+        "minutes": 82,
+        "hours": 1,
+        "avgPerDay": 11.5
       }
     }
   },
   "diffs": {
     "leo": 0,
-    "gab": 17,
+    "gab": 26,
     "savio": 0,
-    "benny": 8,
-    "peter": -29
+    "benny": 0,
+    "peter": 13
   }
 }
